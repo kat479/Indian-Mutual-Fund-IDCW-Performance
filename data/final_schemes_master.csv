@@ -155,13 +155,13 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 ,UTI - Bond Fund ( Segregated - 17022020 ),UTI Mutual Fund,Unknown,Unknown
 ,UTI - Bond Fund ( Segregated - 17022020 ),UTI Mutual Fund,Unknown,Unknown
 ,UTI - Bond Fund ( Segregated - 17022020 ),UTI Mutual Fund,Unknown,Unknown
-,Aditya Birla Sun Life Credit Risk Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
+0P00015W8Z.BO,Aditya Birla Sun Life Credit Risk Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P00015W90.BO,Aditya Birla Sun Life Credit Risk Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P00015W8Y.BO,Aditya Birla Sun Life Credit Risk Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P00015W8W.BO,Aditya Birla Sun Life Credit Risk Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 ,Aditya Birla Sun Life Credit Risk Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P00015W8V.BO,Aditya Birla Sun Life Credit Risk Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
-0P00019R1B.BO,BANDHAN CREDIT RISK FUND,Bandhan Mutual Fund,Unknown,Unknown
+,BANDHAN CREDIT RISK FUND,Bandhan Mutual Fund,Unknown,Unknown
 0P00019R18.BO,BANDHAN CREDIT RISK FUND,Bandhan Mutual Fund,Unknown,Unknown
 0P00019R15.BO,BANDHAN CREDIT RISK FUND,Bandhan Mutual Fund,Unknown,Unknown
 0P00019R16.BO,BANDHAN CREDIT RISK FUND,Bandhan Mutual Fund,Unknown,Unknown
@@ -397,7 +397,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001Q8HC.BO,quant Gilt Fund,quant Mutual Fund,Unknown,Unknown
 0P0001Q8HF.BO,quant Gilt Fund,quant Mutual Fund,Unknown,Unknown
 0P00005UR1.BO,SBI GILT FUND,SBI Mutual Fund,Unknown,Unknown
-,SBI GILT FUND,SBI Mutual Fund,Unknown,Unknown
+0P00005UR3.BO,SBI GILT FUND,SBI Mutual Fund,Unknown,Unknown
 0P0000XVK2.BO,SBI GILT FUND,SBI Mutual Fund,Unknown,Unknown
 0P0000XVJZ.BO,SBI GILT FUND,SBI Mutual Fund,Unknown,Unknown
 0P00005UQW.BO,SBI GILT FUND,SBI Mutual Fund,Unknown,Unknown
@@ -685,7 +685,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001XPC2.BO,The Wealth Company Liquid Fund,The Wealth Company Mutual Fund,Unknown,Unknown
 0P0001XPC0.BO,The Wealth Company Liquid Fund,The Wealth Company Mutual Fund,Unknown,Unknown
 ,The Wealth Company Liquid Fund,The Wealth Company Mutual Fund,Unknown,Unknown
-0P0001YPYF.BO,The Wealth Company Liquid Fund,The Wealth Company Mutual Fund,Unknown,Unknown
+,The Wealth Company Liquid Fund,The Wealth Company Mutual Fund,Unknown,Unknown
 0P0001XPC1.BO,The Wealth Company Liquid Fund,The Wealth Company Mutual Fund,Unknown,Unknown
 0P0001XRYE.BO,The Wealth Company Liquid Fund,The Wealth Company Mutual Fund,Unknown,Unknown
 ,TRUSTMF Liquid Fund,Unknown,Unknown,Unknown
@@ -812,13 +812,6 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001ULRX.BO,Bank of India Money Market Fund,Bank of India Mutual Fund,Unknown,Unknown
 0P0001ULS0.BO,Bank of India Money Market Fund,Bank of India Mutual Fund,Unknown,Unknown
 ,Bank of India Money Market Fund,Bank of India Mutual Fund,Unknown,Unknown
-0P00014JBK.BO,Edelweiss Money Market Fund,Edelweiss Mutual Fund,Unknown,Unknown
-0P0000XV55.BO,Edelweiss Money Market Fund,Edelweiss Mutual Fund,Unknown,Unknown
-0P000125VE.BO,Edelweiss Money Market Fund,Edelweiss Mutual Fund,Unknown,Unknown
-0P0000IUMH.BO,Edelweiss Money Market Fund,Edelweiss Mutual Fund,Unknown,Unknown
-0P0000X427.BO,Edelweiss Money Market Fund,Edelweiss Mutual Fund,Unknown,Unknown
-0P0000IUTU.BO,Edelweiss Money Market Fund,Edelweiss Mutual Fund,Unknown,Unknown
-0P0000IUH5.BO,Edelweiss Money Market Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P0000XVQH.BO,Franklin India Money Market Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
 0P0001TP1A.BO,Franklin India Money Market Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
 0P00005WIG.BO,Franklin India Money Market Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
@@ -833,7 +826,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001TP19.BO,Franklin India Money Market Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
 ,HDFC Money Market Fund,HDFC Mutual Fund,Unknown,Unknown
 ,HDFC Money Market Fund,HDFC Mutual Fund,Unknown,Unknown
-0P00005WLQ.BO,HDFC Money Market Fund,HDFC Mutual Fund,Unknown,Unknown
+,HDFC Money Market Fund,HDFC Mutual Fund,Unknown,Unknown
 0P0000XW6V.BO,HDFC Money Market Fund,HDFC Mutual Fund,Unknown,Unknown
 0P00005WLR.BO,HDFC Money Market Fund,HDFC Mutual Fund,Unknown,Unknown
 0P0000XW6W.BO,HDFC Money Market Fund,HDFC Mutual Fund,Unknown,Unknown
@@ -851,7 +844,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P00005WD3.BO,ICICI Prudential Money Market Fund - Cash Option,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P000135C7.BO,ICICI Prudential Money Market Fund - Cash Option,ICICI Prudential Mutual Fund,Unknown,Unknown
 ,ICICI Prudential Money Market Fund - Cash Option,ICICI Prudential Mutual Fund,Unknown,Unknown
-,ICICI Prudential Money Market Fund - Cash Option,ICICI Prudential Mutual Fund,Unknown,Unknown
+0P0001BAFC.BO,ICICI Prudential Money Market Fund - Cash Option,ICICI Prudential Mutual Fund,Unknown,Unknown
 ,ICICI Prudential Money Market Fund - Cash Option,ICICI Prudential Mutual Fund,Unknown,Unknown
 ,JM Money Market Fund,JM Financial Mutual Fund,Unknown,Unknown
 ,JM Money Market Fund,JM Financial Mutual Fund,Unknown,Unknown
@@ -933,7 +926,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 ,UTI - Money Market Fund,UTI Mutual Fund,Unknown,Unknown
 0P0001BBJ1.BO,UTI - Money Market Fund,UTI Mutual Fund,Unknown,Unknown
 0P00005UZJ.BO,UTI - Money Market Fund,UTI Mutual Fund,Unknown,Unknown
-,UTI - Money Market Fund,UTI Mutual Fund,Unknown,Unknown
+0P00018S3H.BO,UTI - Money Market Fund,UTI Mutual Fund,Unknown,Unknown
 ,UTI - Money Market Fund,UTI Mutual Fund,Unknown,Unknown
 0P0001EEIF.BO,UTI - Money Market Fund,UTI Mutual Fund,Unknown,Unknown
 0P00016WH0.BO,UTI - Money Market Fund,UTI Mutual Fund,Unknown,Unknown
@@ -966,7 +959,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 ,Bajaj Finserv Overnight Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
 0P0001R8UC.BO,Bajaj Finserv Overnight Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
 0P0001R8U9.BO,Bajaj Finserv Overnight Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
-,Bajaj Finserv Overnight Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
+0P0001R8UD.BO,Bajaj Finserv Overnight Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
 0P0001R8UB.BO,Bajaj Finserv Overnight Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
 0P0001FINY.BO,BANDHAN Overnight Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0001FHX1.BO,BANDHAN Overnight Fund,Bandhan Mutual Fund,Unknown,Unknown
@@ -1286,7 +1279,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0000ZKJO.BO,Motilal Oswal Ultra Short Term Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 ,Motilal Oswal Ultra Short Term Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 ,Motilal Oswal Ultra Short Term Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
-0P0000ZKDM.BO,Motilal Oswal Ultra Short Term Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
+,Motilal Oswal Ultra Short Term Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P0000ZKJP.BO,Motilal Oswal Ultra Short Term Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 ,Motilal Oswal Ultra Short Term Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 ,Tata Ultra Short Term Fund,Tata Mutual Fund,Unknown,Unknown
@@ -1437,7 +1430,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001A3F9.BO,Quantum ELSS Tax Saver Fund,Quantum Mutual Fund,Unknown,Unknown
 0P0000XVL3.BO,SBI ELSS Tax Saver Fund,SBI Mutual Fund,Unknown,Unknown
 0P0000XVL9.BO,SBI ELSS Tax Saver Fund,SBI Mutual Fund,Unknown,Unknown
-,SBI ELSS Tax Saver Fund,SBI Mutual Fund,Unknown,Unknown
+0P00005USL.BO,SBI ELSS Tax Saver Fund,SBI Mutual Fund,Unknown,Unknown
 0P00009J48.BO,SBI ELSS Tax Saver Fund,SBI Mutual Fund,Unknown,Unknown
 0P0001FAJG.BO,Shriram ELSS Tax Saver Fund,Shriram Mutual Fund,Unknown,Unknown
 0P0001FAJH.BO,Shriram ELSS Tax Saver Fund,Shriram Mutual Fund,Unknown,Unknown
@@ -1586,7 +1579,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P00005UYJ.BO,UTI - Flexi Cap Fund.,UTI Mutual Fund,Unknown,Unknown
 0P0000XVSO.BO,UTI - Flexi Cap Fund.,UTI Mutual Fund,Unknown,Unknown
 0P0000XVST.BO,UTI - Flexi Cap Fund.,UTI Mutual Fund,Unknown,Unknown
-,UTI - Flexi Cap Fund.,UTI Mutual Fund,Unknown,Unknown
+0P00005UYI.BO,UTI - Flexi Cap Fund.,UTI Mutual Fund,Unknown,Unknown
 0P0000XVYE.BO,Aditya Birla Sun Life Focused Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0000XVYD.BO,Aditya Birla Sun Life Focused Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P00005V6K.BO,Aditya Birla Sun Life Focused Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
@@ -1655,7 +1648,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 ,Tata Focused Fund,Tata Mutual Fund,Unknown,Unknown
 0P0001IQ8N.BO,Tata Focused Fund,Tata Mutual Fund,Unknown,Unknown
 ,Tata Focused Fund,Tata Mutual Fund,Unknown,Unknown
-0P0001IQ8I.BO,Tata Focused Fund,Tata Mutual Fund,Unknown,Unknown
+,Tata Focused Fund,Tata Mutual Fund,Unknown,Unknown
 0P0001IQ8M.BO,Tata Focused Fund,Tata Mutual Fund,Unknown,Unknown
 0P0001HYZ5.BO,Union Focused Fund,Union Mutual Fund,Unknown,Unknown
 0P0001HYZ6.BO,Union Focused Fund,Union Mutual Fund,Unknown,Unknown
@@ -1768,7 +1761,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P00005X32.BO,Aditya Birla Sun Life Large Cap Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0001TER9.BO,BAJAJ FINSERV LARGE CAP FUND,Bajaj Finserv Mutual Fund,Unknown,Unknown
 0P0001TERA.BO,BAJAJ FINSERV LARGE CAP FUND,Bajaj Finserv Mutual Fund,Unknown,Unknown
-,BAJAJ FINSERV LARGE CAP FUND,Bajaj Finserv Mutual Fund,Unknown,Unknown
+0P0001TERD.BO,BAJAJ FINSERV LARGE CAP FUND,Bajaj Finserv Mutual Fund,Unknown,Unknown
 0P0001TERE.BO,BAJAJ FINSERV LARGE CAP FUND,Bajaj Finserv Mutual Fund,Unknown,Unknown
 0P00008TT2.BO,BANDHAN LARGE CAP FUND,Bandhan Mutual Fund,Unknown,Unknown
 0P00008THT.BO,BANDHAN LARGE CAP FUND,Bandhan Mutual Fund,Unknown,Unknown
@@ -1859,7 +1852,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0000XVPD.BO,Tata Large Cap Fund,Tata Mutual Fund,Unknown,Unknown
 0P00005UWX.BO,Tata Large Cap Fund,Tata Mutual Fund,Unknown,Unknown
 0P0000XVPC.BO,Tata Large Cap Fund,Tata Mutual Fund,Unknown,Unknown
-,Tata Large Cap Fund,Tata Mutual Fund,Unknown,Unknown
+0P00005UWW.BO,Tata Large Cap Fund,Tata Mutual Fund,Unknown,Unknown
 0P0000XVPO.BO,Taurus Large Cap Fund,Taurus Mutual Fund,Unknown,Unknown
 0P0000XVPP.BO,Taurus Large Cap Fund,Taurus Mutual Fund,Unknown,Unknown
 0P00005WIB.BO,Taurus Large Cap Fund,Taurus Mutual Fund,Unknown,Unknown
@@ -1869,7 +1862,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001ABM8.BO,Union Largecap Fund,Union Mutual Fund,Unknown,Unknown
 0P0001ABM7.BO,Union Largecap Fund,Union Mutual Fund,Unknown,Unknown
 0P0000XVTC.BO,UTI - Large Cap Fund,UTI Mutual Fund,Unknown,Unknown
-,UTI - Large Cap Fund,UTI Mutual Fund,Unknown,Unknown
+0P0000XVTI.BO,UTI - Large Cap Fund,UTI Mutual Fund,Unknown,Unknown
 0P00005UZF.BO,UTI - Large Cap Fund,UTI Mutual Fund,Unknown,Unknown
 0P00005UZE.BO,UTI - Large Cap Fund,UTI Mutual Fund,Unknown,Unknown
 0P0000XVXK.BO,Aditya Birla Sun Life Midcap Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
@@ -1898,9 +1891,9 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P00005VDC.BO,Franklin India Mid Cap Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
 0P0000XW8F.BO,HDFC Mid Cap Fund,HDFC Mutual Fund,Unknown,Unknown
 0P00009J3K.BO,HDFC Mid Cap Fund,HDFC Mutual Fund,Unknown,Unknown
-,HDFC Mid Cap Fund,HDFC Mutual Fund,Unknown,Unknown
+0P0000XW8E.BO,HDFC Mid Cap Fund,HDFC Mutual Fund,Unknown,Unknown
 0P00009J3B.BO,HDFC Mid Cap Fund,HDFC Mutual Fund,Unknown,Unknown
-0P0001LOYO.BO,ITI Mid Cap Fund,ITI Mutual Fund,Unknown,Unknown
+,ITI Mid Cap Fund,ITI Mutual Fund,Unknown,Unknown
 0P0001LOYP.BO,ITI Mid Cap Fund,ITI Mutual Fund,Unknown,Unknown
 0P0001LOYR.BO,ITI Mid Cap Fund,ITI Mutual Fund,Unknown,Unknown
 0P0001LOYS.BO,ITI Mid Cap Fund,ITI Mutual Fund,Unknown,Unknown
@@ -1965,7 +1958,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001NMXC.BO,BANDHAN MULTI CAP FUND,Bandhan Mutual Fund,Unknown,Unknown
 0P0001NMX9.BO,BANDHAN MULTI CAP FUND,Bandhan Mutual Fund,Unknown,Unknown
 0P0001NMXD.BO,BANDHAN MULTI CAP FUND,Bandhan Mutual Fund,Unknown,Unknown
-,BANK OF INDIA MULTI CAP FUND,Bank of India Mutual Fund,Unknown,Unknown
+0P0001QGH9.BO,BANK OF INDIA MULTI CAP FUND,Bank of India Mutual Fund,Unknown,Unknown
 0P0001QGHA.BO,BANK OF INDIA MULTI CAP FUND,Bank of India Mutual Fund,Unknown,Unknown
 0P0001QGHC.BO,BANK OF INDIA MULTI CAP FUND,Bank of India Mutual Fund,Unknown,Unknown
 0P0001QGHD.BO,BANK OF INDIA MULTI CAP FUND,Bank of India Mutual Fund,Unknown,Unknown
@@ -2045,7 +2038,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P00005V6E.BO,Aditya Birla Sun Life Digital India Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0000XY0X.BO,Aditya Birla Sun Life Digital India Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P00005V6D.BO,Aditya Birla Sun Life Digital India Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
-,Aditya Birla Sun Life ESG Integration Strategy Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
+0P0001L6O4.BO,Aditya Birla Sun Life ESG Integration Strategy Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0001L6O3.BO,Aditya Birla Sun Life ESG Integration Strategy Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0001L6O7.BO,Aditya Birla Sun Life ESG Integration Strategy Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0001L6O6.BO,Aditya Birla Sun Life ESG Integration Strategy Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
@@ -2053,7 +2046,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P00005X2W.BO,Aditya Birla Sun Life Infrastructure Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0000XVX8.BO,Aditya Birla Sun Life Infrastructure Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P00005V5G.BO,Aditya Birla Sun Life Infrastructure Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
-,Aditya Birla Sun Life International Equity Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
+0P0000XVXC.BO,Aditya Birla Sun Life International Equity Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0000XVXA.BO,Aditya Birla Sun Life International Equity Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0000AEKO.BO,Aditya Birla Sun Life International Equity Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0000AEKP.BO,Aditya Birla Sun Life International Equity Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
@@ -2164,7 +2157,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001UHHT.BO,Edelweiss Consumption Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P0001UHHU.BO,Edelweiss Consumption Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P0001YJJH.BO,Edelweiss Financial Services Fund,Edelweiss Mutual Fund,Unknown,Unknown
-0P0001YJJI.BO,Edelweiss Financial Services Fund,Edelweiss Mutual Fund,Unknown,Unknown
+,Edelweiss Financial Services Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P0001YJJL.BO,Edelweiss Financial Services Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P0001YJJM.BO,Edelweiss Financial Services Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P0001CN9E.BO,Edelweiss Recently Listed IPO Fund,Edelweiss Mutual Fund,Unknown,Unknown
@@ -2449,7 +2442,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001XSOV.BO,Motilal Oswal Consumption Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P0001XSOX.BO,Motilal Oswal Consumption Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P0001XSOY.BO,Motilal Oswal Consumption Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
-0P0001TUN0.BO,Motilal Oswal Digital India Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
+,Motilal Oswal Digital India Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P0001TUN1.BO,Motilal Oswal Digital India Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P0001TUN4.BO,Motilal Oswal Digital India Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P0001TUN3.BO,Motilal Oswal Digital India Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
@@ -2522,7 +2515,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001RDEZ.BO,quant Manufacturing Fund,quant Mutual Fund,Unknown,Unknown
 0P0001RDF2.BO,quant Manufacturing Fund,quant Mutual Fund,Unknown,Unknown
 0P0001RDF0.BO,quant Manufacturing Fund,quant Mutual Fund,Unknown,Unknown
-0P0001RDF3.BO,quant Manufacturing Fund,quant Mutual Fund,Unknown,Unknown
+,quant Manufacturing Fund,quant Mutual Fund,Unknown,Unknown
 0P0001RTBV.BO,quant Momentum Fund,quant Mutual Fund,Unknown,Unknown
 0P0001RTBY.BO,quant Momentum Fund,quant Mutual Fund,Unknown,Unknown
 0P0001RTBW.BO,quant Momentum Fund,quant Mutual Fund,Unknown,Unknown
@@ -2531,11 +2524,11 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001SCGK.BO,quant PSU Fund,quant Mutual Fund,Unknown,Unknown
 0P0001SCGI.BO,quant PSU Fund,quant Mutual Fund,Unknown,Unknown
 0P0001SCGL.BO,quant PSU Fund,quant Mutual Fund,Unknown,Unknown
-0P0001M4P4.BO,quant Quantamental Fund,quant Mutual Fund,Unknown,Unknown
+,quant Quantamental Fund,quant Mutual Fund,Unknown,Unknown
 0P0001M4P7.BO,quant Quantamental Fund,quant Mutual Fund,Unknown,Unknown
 0P0001M4P5.BO,quant Quantamental Fund,quant Mutual Fund,Unknown,Unknown
 0P0001M4P8.BO,quant Quantamental Fund,quant Mutual Fund,Unknown,Unknown
-,quant Teck Fund,quant Mutual Fund,Unknown,Unknown
+0P0001RIHF.BO,quant Teck Fund,quant Mutual Fund,Unknown,Unknown
 0P0001RIHI.BO,quant Teck Fund,quant Mutual Fund,Unknown,Unknown
 0P0001RIHG.BO,quant Teck Fund,quant Mutual Fund,Unknown,Unknown
 0P0001RIHJ.BO,quant Teck Fund,quant Mutual Fund,Unknown,Unknown
@@ -2559,7 +2552,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0000XVK0.BO,SBI CONSUMPTION OPPORTUNITIES FUND,SBI Mutual Fund,Unknown,Unknown
 0P0000Z34R.BO,SBI CONSUMPTION OPPORTUNITIES FUND,SBI Mutual Fund,Unknown,Unknown
 0P00005USH.BO,SBI CONSUMPTION OPPORTUNITIES FUND,SBI Mutual Fund,Unknown,Unknown
-0P0001SCLD.BO,SBI Energy Opportunities Fund,SBI Mutual Fund,Unknown,Unknown
+,SBI Energy Opportunities Fund,SBI Mutual Fund,Unknown,Unknown
 0P0001SCLE.BO,SBI Energy Opportunities Fund,SBI Mutual Fund,Unknown,Unknown
 0P0001SCLH.BO,SBI Energy Opportunities Fund,SBI Mutual Fund,Unknown,Unknown
 0P0001SCLI.BO,SBI Energy Opportunities Fund,SBI Mutual Fund,Unknown,Unknown
@@ -2726,9 +2719,9 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001SDTW.BO,Union Business Cycle Fund,Union Mutual Fund,Unknown,Unknown
 0P0001SDTZ.BO,Union Business Cycle Fund,Union Mutual Fund,Unknown,Unknown
 0P0001SDU0.BO,Union Business Cycle Fund,Union Mutual Fund,Unknown,Unknown
-0P0001YEFL.BO,Union Consumption Fund,Union Mutual Fund,Unknown,Unknown
-0P0001YEFM.BO,Union Consumption Fund,Union Mutual Fund,Unknown,Unknown
 ,Union Consumption Fund,Union Mutual Fund,Unknown,Unknown
+0P0001YEFM.BO,Union Consumption Fund,Union Mutual Fund,Unknown,Unknown
+0P0001YEFP.BO,Union Consumption Fund,Union Mutual Fund,Unknown,Unknown
 0P0001YEFQ.BO,Union Consumption Fund,Union Mutual Fund,Unknown,Unknown
 0P0001RDN3.BO,Union Innovation & Opportunities Fund,Union Mutual Fund,Unknown,Unknown
 0P0001RDMV.BO,Union Innovation & Opportunities Fund,Union Mutual Fund,Unknown,Unknown
@@ -2794,7 +2787,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001J4A3.BO,ITI Small Cap Fund,ITI Mutual Fund,Unknown,Unknown
 0P00005WUH.BO,Kotak Small Cap Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0000XV6I.BO,Kotak Small Cap Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
-0P00005WUG.BO,Kotak Small Cap Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
+,Kotak Small Cap Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0000XV6H.BO,Kotak Small Cap Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0001AKT0.BO,LIC MF Small Cap Fund,LIC Mutual Fund,Unknown,Unknown
 0P0001AKT1.BO,LIC MF Small Cap Fund,LIC Mutual Fund,Unknown,Unknown
@@ -2871,11 +2864,11 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0000XW6Q.BO,HDFC Value Fund,HDFC Mutual Fund,Unknown,Unknown
 0P00005WLL.BO,HDFC Value Fund,HDFC Mutual Fund,Unknown,Unknown
 0P0000XWAB.BO,ICICI Prudential Value Fund (erstwhile Value Discovery Fund),ICICI Prudential Mutual Fund,Unknown,Unknown
-,ICICI Prudential Value Fund (erstwhile Value Discovery Fund),ICICI Prudential Mutual Fund,Unknown,Unknown
+0P0000XWAA.BO,ICICI Prudential Value Fund (erstwhile Value Discovery Fund),ICICI Prudential Mutual Fund,Unknown,Unknown
 0P00005WZZ.BO,ICICI Prudential Value Fund (erstwhile Value Discovery Fund),ICICI Prudential Mutual Fund,Unknown,Unknown
 0P00005WZY.BO,ICICI Prudential Value Fund (erstwhile Value Discovery Fund),ICICI Prudential Mutual Fund,Unknown,Unknown
 0P0001MJJG.BO,ITI Value Fund,ITI Mutual Fund,Unknown,Unknown
-0P0001MJJH.BO,ITI Value Fund,ITI Mutual Fund,Unknown,Unknown
+,ITI Value Fund,ITI Mutual Fund,Unknown,Unknown
 0P0001MJJJ.BO,ITI Value Fund,ITI Mutual Fund,Unknown,Unknown
 0P0001MJJK.BO,ITI Value Fund,ITI Mutual Fund,Unknown,Unknown
 0P0001E1W2.BO,LIC MF Value Fund,LIC Mutual Fund,Unknown,Unknown
@@ -2943,7 +2936,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0000XV1I.BO,BANDHAN ELSS - Tax Saver Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0000XV1J.BO,BANDHAN ELSS - Tax Saver Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0000JXJE.BO,BANDHAN ELSS - Tax Saver Fund,Bandhan Mutual Fund,Unknown,Unknown
-,BANDHAN ELSS - Tax Saver Fund,Bandhan Mutual Fund,Unknown,Unknown
+0P0000K0LR.BO,BANDHAN ELSS - Tax Saver Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0000K1PL.BO,BANK OF INDIA ELSS TAX SAVER FUND,Bank of India Mutual Fund,Unknown,Unknown
 0P0000XVZR.BO,BANK OF INDIA ELSS TAX SAVER FUND,Bank of India Mutual Fund,Unknown,Unknown
 0P0000XVZQ.BO,BANK OF INDIA ELSS TAX SAVER FUND,Bank of India Mutual Fund,Unknown,Unknown
@@ -2990,7 +2983,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0000XV9M.BO,LIC MF ELSS Tax Saver Fund,LIC Mutual Fund,Unknown,Unknown
 0P00005WW5.BO,LIC MF ELSS Tax Saver Fund,LIC Mutual Fund,Unknown,Unknown
 0P00005WW4.BO,LIC MF ELSS Tax Saver Fund,LIC Mutual Fund,Unknown,Unknown
-,Mahindra Manulife ELSS Tax Saver Fund,Mahindra Manulife Mutual Fund,Unknown,Unknown
+0P00018X6V.BO,Mahindra Manulife ELSS Tax Saver Fund,Mahindra Manulife Mutual Fund,Unknown,Unknown
 0P00018X6W.BO,Mahindra Manulife ELSS Tax Saver Fund,Mahindra Manulife Mutual Fund,Unknown,Unknown
 0P00018X6U.BO,Mahindra Manulife ELSS Tax Saver Fund,Mahindra Manulife Mutual Fund,Unknown,Unknown
 0P00018X6X.BO,Mahindra Manulife ELSS Tax Saver Fund,Mahindra Manulife Mutual Fund,Unknown,Unknown
@@ -3049,7 +3042,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001OAAV.BO,Invesco India Flexi Cap Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0001OAAW.BO,Invesco India Flexi Cap Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0001OAAY.BO,Invesco India Flexi Cap Fund,Invesco Mutual Fund,Unknown,Unknown
-,Invesco India Flexi Cap Fund,Invesco Mutual Fund,Unknown,Unknown
+0P0001OAAZ.BO,Invesco India Flexi Cap Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0001XLG5.BO,JioBlackRock Flexi Cap Fund,Unknown,Unknown,Unknown
 0P0001XLG6.BO,JioBlackRock Flexi Cap Fund,Unknown,Unknown,Unknown
 0P0000XV4Y.BO,JM Flexi Cap Fund,JM Financial Mutual Fund,Unknown,Unknown
@@ -3186,7 +3179,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P00019W5W.BO,Groww Large Cap Fund,Groww Mutual Fund,Unknown,Unknown
 0P0000VDYV.BO,Groww Large Cap Fund,Groww Mutual Fund,Unknown,Unknown
 0P00019W5X.BO,Groww Large Cap Fund,Groww Mutual Fund,Unknown,Unknown
-0P00019WGY.BO,Groww Large Cap Fund,Groww Mutual Fund,Unknown,Unknown
+,Groww Large Cap Fund,Groww Mutual Fund,Unknown,Unknown
 0P00019WZ1.BO,Groww Large Cap Fund,Groww Mutual Fund,Unknown,Unknown
 0P0000XW9A.BO,HSBC Large Cap Fund,HSBC Mutual Fund,Unknown,Unknown
 0P0000XW99.BO,HSBC Large Cap Fund,HSBC Mutual Fund,Unknown,Unknown
@@ -3343,7 +3336,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001Y6XK.BO,Bandhan Healthcare Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0001Y6XL.BO,Bandhan Healthcare Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0001Y6XO.BO,Bandhan Healthcare Fund,Bandhan Mutual Fund,Unknown,Unknown
-,Bandhan Healthcare Fund,Bandhan Mutual Fund,Unknown,Unknown
+0P0001Y6XP.BO,Bandhan Healthcare Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0000TFY7.BO,BANDHAN Infrastructure Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0000TFY8.BO,BANDHAN Infrastructure Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0000XV0S.BO,BANDHAN Infrastructure Fund,Bandhan Mutual Fund,Unknown,Unknown
@@ -3446,7 +3439,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P00009PUP.BO,ICICI Prudential Small Cap Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 ,ICICI Prudential Small Cap Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P0001EQU4.BO,Invesco India Small Cap Fund,Invesco Mutual Fund,Unknown,Unknown
-,Invesco India Small Cap Fund,Invesco Mutual Fund,Unknown,Unknown
+0P0001EQU2.BO,Invesco India Small Cap Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0001EQU7.BO,Invesco India Small Cap Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0001EQU5.BO,Invesco India Small Cap Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0001STED.BO,JM Small Cap Fund,JM Financial Mutual Fund,Unknown,Unknown
@@ -3459,7 +3452,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001Q32V.BO,Mahindra Manulife Small Cap Fund,Mahindra Manulife Mutual Fund,Unknown,Unknown
 0P0001UH4K.BO,Mirae Asset Small Cap Fund,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001UH4L.BO,Mirae Asset Small Cap Fund,Mirae Asset Mutual Fund,Unknown,Unknown
-,Mirae Asset Small Cap Fund,Mirae Asset Mutual Fund,Unknown,Unknown
+0P0001UH4N.BO,Mirae Asset Small Cap Fund,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001UH4O.BO,Mirae Asset Small Cap Fund,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001XW4D.BO,Samco Small Cap Fund,Samco Mutual Fund,Unknown,Unknown
 0P0001XW4E.BO,Samco Small Cap Fund,Samco Mutual Fund,Unknown,Unknown
@@ -3476,7 +3469,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001QEJ7.BO,Axis Business Cycles Fund,Axis Mutual Fund,Unknown,Unknown
 0P0001QEJ8.BO,Axis Business Cycles Fund,Axis Mutual Fund,Unknown,Unknown
 0P0001TGTU.BO,Axis Consumption Fund,Axis Mutual Fund,Unknown,Unknown
-,Axis Consumption Fund,Axis Mutual Fund,Unknown,Unknown
+0P0001TGTV.BO,Axis Consumption Fund,Axis Mutual Fund,Unknown,Unknown
 0P0001TGTX.BO,Axis Consumption Fund,Axis Mutual Fund,Unknown,Unknown
 0P0001TGTY.BO,Axis Consumption Fund,Axis Mutual Fund,Unknown,Unknown
 0P0001S08R.BO,Axis India Manufacturing Fund,Axis Mutual Fund,Unknown,Unknown
@@ -3492,7 +3485,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0001U390.BO,Axis Momentum Fund,Axis Mutual Fund,Unknown,Unknown
 0P0001U391.BO,Axis Momentum Fund,Axis Mutual Fund,Unknown,Unknown
 0P0001MN6Y.BO,Axis Quant Fund,Axis Mutual Fund,Unknown,Unknown
-,Axis Quant Fund,Axis Mutual Fund,Unknown,Unknown
+0P0001MN6Z.BO,Axis Quant Fund,Axis Mutual Fund,Unknown,Unknown
 0P0001MN71.BO,Axis Quant Fund,Axis Mutual Fund,Unknown,Unknown
 0P0001MN72.BO,Axis Quant Fund,Axis Mutual Fund,Unknown,Unknown
 0P0001VOO4.BO,Axis Services Opportunities Fund,Axis Mutual Fund,Unknown,Unknown
@@ -3518,7 +3511,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0000XW06.BO,Canara Robeco Consumption Fund,Canara Robeco Mutual Fund,Unknown,Unknown
 0P0000XW05.BO,Canara Robeco Consumption Fund,Canara Robeco Mutual Fund,Unknown,Unknown
 0P0000KSLM.BO,Canara Robeco Consumption Fund,Canara Robeco Mutual Fund,Unknown,Unknown
-,Canara Robeco Consumption Fund,Canara Robeco Mutual Fund,Unknown,Unknown
+0P0000N41O.BO,Canara Robeco Consumption Fund,Canara Robeco Mutual Fund,Unknown,Unknown
 0P0000XW0M.BO,Canara Robeco Infrastructure Fund,Canara Robeco Mutual Fund,Unknown,Unknown
 0P0000XW0L.BO,Canara Robeco Infrastructure Fund,Canara Robeco Mutual Fund,Unknown,Unknown
 0P00005V7N.BO,Canara Robeco Infrastructure Fund,Canara Robeco Mutual Fund,Unknown,Unknown
@@ -3632,7 +3625,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P00037FF6.BO,Motilal Oswal Quality Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P00037FF7.BO,Motilal Oswal Quality Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P00037FF9.BO,Motilal Oswal Quality Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
-0P00037FFA.BO,Motilal Oswal Quality Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
+,Motilal Oswal Quality Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P0001UL2Q.BO,Nippon India Active Momentum Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001UL2O.BO,Nippon India Active Momentum Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001UL2R.BO,Nippon India Active Momentum Fund,Nippon India Mutual Fund,Unknown,Unknown
@@ -3642,10 +3635,10 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P0000XVF1.BO,Nippon India Consumption Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P00005UQ3.BO,Nippon India Consumption Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P00005UQ2.BO,Nippon India Consumption Fund,Nippon India Mutual Fund,Unknown,Unknown
-0P00005UQ4.BO,Nippon India Consumption Fund,Nippon India Mutual Fund,Unknown,Unknown
+,Nippon India Consumption Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P00013Z2S.BO,Nippon India Japan Equity Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P00013Z2P.BO,Nippon India Japan Equity Fund,Nippon India Mutual Fund,Unknown,Unknown
-,Nippon India Japan Equity Fund,Nippon India Mutual Fund,Unknown,Unknown
+0P00013Z2R.BO,Nippon India Japan Equity Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P00013Z2Q.BO,Nippon India Japan Equity Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P00013Z2O.BO,Nippon India Japan Equity Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P00013Z2N.BO,Nippon India Japan Equity Fund,Nippon India Mutual Fund,Unknown,Unknown
@@ -3662,7 +3655,7 @@ yahoo_symbol,Scheme Name,AMC,Plan,Option
 0P00016GW1.BO,Nippon India US Equity Opportunities Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P00016GW3.BO,Nippon India US Equity Opportunities Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P00035XVC.BO,NJ Momentum Fund,NJ Mutual Fund,Unknown,Unknown
-,NJ Momentum Fund,NJ Mutual Fund,Unknown,Unknown
+0P00035XVD.BO,NJ Momentum Fund,NJ Mutual Fund,Unknown,Unknown
 0P00035XVE.BO,NJ Momentum Fund,NJ Mutual Fund,Unknown,Unknown
 0P00035XVF.BO,NJ Momentum Fund,NJ Mutual Fund,Unknown,Unknown
 0P0001U3KD.BO,PGIM India Healthcare Fund,PGIM India Mutual Fund,Unknown,Unknown
@@ -3806,7 +3799,7 @@ SENSEXETF.NS,Mirae Asset BSE Sensex ETF,Mirae Asset Mutual Fund,Unknown,Unknown
 HEALTHCARE.NS,Mirae Asset Nifty 500 Healthcare ETF,Mirae Asset Mutual Fund,Unknown,Unknown
 VALUE.NS,Mirae Asset Nifty 500 Value 50 ETF,Mirae Asset Mutual Fund,Unknown,Unknown
 ,Mirae Asset Nifty Bank ETF,Mirae Asset Mutual Fund,Unknown,Unknown
-ENERGY.NS,Mirae Asset Nifty Energy ETF,Mirae Asset Mutual Fund,Unknown,Unknown
+,Mirae Asset Nifty Energy ETF,Mirae Asset Mutual Fund,Unknown,Unknown
 ,Mirae Asset Nifty EV and New Age Automotive ETF,Mirae Asset Mutual Fund,Unknown,Unknown
 ,Mirae Asset Nifty Financial Services ETF,Mirae Asset Mutual Fund,Unknown,Unknown
 INFRA.NS,Mirae Asset Nifty India Infrastructure & Logistics ETF,Mirae Asset Mutual Fund,Unknown,Unknown
@@ -3831,6 +3824,7 @@ MOPVTBANK.NS,Motilal Oswal Nifty Private Bank ETF,Motilal Oswal Mutual Fund,Unkn
 MOPSUBANK.NS,Motilal Oswal Nifty PSU Bank ETF,Motilal Oswal Mutual Fund,Unknown,Unknown
 MOREIT.NS,Motilal Oswal Nifty REITS & Realty ETF,Motilal Oswal Mutual Fund,Unknown,Unknown
 MOGROWTH.NS,Motilal Oswal Nifty500 Growth 50 ETF,Motilal Oswal Mutual Fund,Unknown,Growth
+SNXT50BEES.BO,Nippon India ETF BSE Sensex Next 50,Nippon India Mutual Fund,Unknown,Unknown
 SBIDEFETF.NS,SBI BSE India Defence ETF,SBI Mutual Fund,Unknown,Unknown
 ,UTI - BSE Sensex Next 50 Exchange Traded Fund,UTI Mutual Fund,Unknown,Unknown
 ,UTI - Nifty Next 50 Exchange Traded Fund,UTI Mutual Fund,Unknown,Unknown
@@ -3856,8 +3850,10 @@ BBNPPGOLD.NS,Baroda BNP Paribas Gold ETF,Baroda BNP Paribas Mutual Fund,Unknown,
 CHOICEGOLD.NS,Choice Gold ETF,Choice Mutual Fund,Unknown,Unknown
 ,DSP Gold ETF,DSP Mutual Fund,Unknown,Unknown
 GROWWGOLD.NS,Groww Gold ETF,Groww Mutual Fund,Unknown,Unknown
+HSBCGOLD.NS,HSBC Gold ETF,HSBC Mutual Fund,Unknown,Unknown
 ,Invesco India Gold Exchange Traded Fund,Invesco Mutual Fund,Unknown,Unknown
 ,Mirae Asset Gold ETF,Mirae Asset Mutual Fund,Unknown,Unknown
+,Nippon India ETF Gold BeES,Nippon India Mutual Fund,Unknown,Unknown
 ,UTI - Gold Exchange Traded Fund,UTI Mutual Fund,Unknown,Unknown
 GOLDCASE.NS,Zerodha CASE Gold ETF,Zerodha Mutual Fund,Unknown,Unknown
 HYBRIDETF.NS,Mirae Asset Nifty200 Momentum 30 Plus 8-13 yr G-Sec 50:50 ETF,Mirae Asset Mutual Fund,Unknown,Unknown
@@ -3877,7 +3873,7 @@ GROWWNET.NS,Groww Nifty India Internet ETF,Groww Mutual Fund,Unknown,Unknown
 GROWWRAIL.NS,Groww Nifty India Railways PSU ETF,Groww Mutual Fund,Unknown,Unknown
 GROWWMETAL.NS,Groww Nifty Metal ETF,Groww Mutual Fund,Unknown,Unknown
 GROWWMC150.NS,Groww Nifty Midcap 150 ETF,Groww Mutual Fund,Unknown,Unknown
-,Groww Nifty Next 50 ETF,Groww Mutual Fund,Unknown,Unknown
+GROWWNXT50.NS,Groww Nifty Next 50 ETF,Groww Mutual Fund,Unknown,Unknown
 PVTBKGROWW.NS,Groww Nifty Private Bank ETF,Groww Mutual Fund,Unknown,Unknown
 GROWWPSE.NS,Groww Nifty PSE ETF,Groww Mutual Fund,Unknown,Unknown
 GROWWPSUBK.NS,Groww Nifty PSU Bank ETF,Groww Mutual Fund,Unknown,Unknown
@@ -3885,7 +3881,7 @@ GROWWRLTY.NS,Groww Nifty Realty ETF,Groww Mutual Fund,Unknown,Unknown
 GROWWSC250.NS,Groww Nifty Smallcap 250 ETF,Groww Mutual Fund,Unknown,Unknown
 SMALLGROWW.NS,Groww Nifty Smallcap 250 Momentum Quality 100 ETF,Groww Mutual Fund,Unknown,Unknown
 INSUREIETF.NS,ICICI Prudential BSE Insurance ETF,ICICI Prudential Mutual Fund,Unknown,Unknown
-,ICICI Prudential BSE Power ETF,ICICI Prudential Mutual Fund,Unknown,Unknown
+POWERIETF.NS,ICICI Prudential BSE Power ETF,ICICI Prudential Mutual Fund,Unknown,Unknown
 PHARMAIETF.NS,ICICI Prudential Nifty Pharma ETF,ICICI Prudential Mutual Fund,Unknown,Unknown
 FARBEES.NS,Nippon India CRISIL-IBX FAR Gilt ETF,Nippon India Mutual Fund,Unknown,Unknown
 SILVER360.NS,360 ONE Silver ETF,360 ONE Mutual Fund,Unknown,Unknown
@@ -3895,6 +3891,7 @@ SILVERAXIS.NS,Axis Silver ETF,Axis Mutual Fund,Unknown,Unknown
 GROWWSLVR.NS,Groww Silver ETF,Groww Mutual Fund,Unknown,Unknown
 IVZSILVER.NS,Invesco India Silver ETF,Invesco Mutual Fund,Unknown,Unknown
 ,Mirae Asset Silver ETF,Mirae Asset Mutual Fund,Unknown,Unknown
+SILVERBEES.NS,Nippon India Silver ETF,Nippon India Mutual Fund,Unknown,Unknown
 SILVER001.NS,quant Silver ETF,quant Mutual Fund,Unknown,Unknown
 SILVERBETA.NS,UTI Silver Exchange Traded Fund,UTI Mutual Fund,Unknown,Unknown
 SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
@@ -4038,7 +4035,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00036TOQ.BO,Kotak Diversified Equity All Cap Omni FOF,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P00036TOS.BO,Kotak Diversified Equity All Cap Omni FOF,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P00036TOT.BO,Kotak Diversified Equity All Cap Omni FOF,Kotak Mahindra Mutual Fund,Unknown,Unknown
-0P0002D13N.BO,Kotak Multi Asset Active FOF,Kotak Mahindra Mutual Fund,Unknown,Unknown
+,Kotak Multi Asset Active FOF,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0002D13H.BO,Kotak Multi Asset Active FOF,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0002D13J.BO,Kotak Multi Asset Active FOF,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0002D13K.BO,Kotak Multi Asset Active FOF,Kotak Mahindra Mutual Fund,Unknown,Unknown
@@ -4078,9 +4075,9 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001X8TB.BO,Mirae Asset Gold Silver Passive FoF,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001NSKF.BO,Mirae Asset Hang Seng TECH ETF Fund of Fund,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001NSKG.BO,Mirae Asset Hang Seng TECH ETF Fund of Fund,Mirae Asset Mutual Fund,Unknown,Unknown
-,Mirae Asset Income plus Arbitrage Active FOF,Mirae Asset Mutual Fund,Unknown,Unknown
+0P0001VPMI.BO,Mirae Asset Income plus Arbitrage Active FOF,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001VPMJ.BO,Mirae Asset Income plus Arbitrage Active FOF,Mirae Asset Mutual Fund,Unknown,Unknown
-,Mirae Asset Income plus Arbitrage Active FOF,Mirae Asset Mutual Fund,Unknown,Unknown
+0P0001VPML.BO,Mirae Asset Income plus Arbitrage Active FOF,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001VPMM.BO,Mirae Asset Income plus Arbitrage Active FOF,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001X8T2.BO,Mirae Asset Multi Factor Passive FOF,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001X8T3.BO,Mirae Asset Multi Factor Passive FOF,Mirae Asset Mutual Fund,Unknown,Unknown
@@ -4122,7 +4119,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00021FSZ.BO,Mirae Asset Silver ETF FOF,Mirae Asset Mutual Fund,Unknown,Unknown
 0P00021FT0.BO,Mirae Asset Silver ETF FOF,Mirae Asset Mutual Fund,Unknown,Unknown
 0P00021FT3.BO,Mirae Asset Silver ETF FOF,Mirae Asset Mutual Fund,Unknown,Unknown
-,Motilal Oswal Multi Asset - Omni Fund of Funds,Motilal Oswal Mutual Fund,Unknown,Unknown
+0P00069B1J.BO,Motilal Oswal Multi Asset - Omni Fund of Funds,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P00069B1K.BO,Motilal Oswal Multi Asset - Omni Fund of Funds,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P00069B1M.BO,Motilal Oswal Multi Asset - Omni Fund of Funds,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P00069B1N.BO,Motilal Oswal Multi Asset - Omni Fund of Funds,Motilal Oswal Mutual Fund,Unknown,Unknown
@@ -4132,6 +4129,10 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00036X92.BO,Nippon India Income Plus Arbitrage Omni Fund of Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P00036X94.BO,Nippon India Income Plus Arbitrage Omni Fund of Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P00036X95.BO,Nippon India Income Plus Arbitrage Omni Fund of Fund,Nippon India Mutual Fund,Unknown,Unknown
+0P0001LHSS.BO,Nippon India Multi - Asset Omni FoF,Nippon India Mutual Fund,Unknown,Unknown
+0P0001LHST.BO,Nippon India Multi - Asset Omni FoF,Nippon India Mutual Fund,Unknown,Unknown
+0P0001LHSW.BO,Nippon India Multi - Asset Omni FoF,Nippon India Mutual Fund,Unknown,Unknown
+0P0001LHSV.BO,Nippon India Multi - Asset Omni FoF,Nippon India Mutual Fund,Unknown,Unknown
 0P00036X8V.BO,quant Income Plus Arbitrage Active FOF,quant Mutual Fund,Unknown,Unknown
 0P00036X8Y.BO,quant Income Plus Arbitrage Active FOF,quant Mutual Fund,Unknown,Unknown
 0P00036X8W.BO,quant Income Plus Arbitrage Active FOF,quant Mutual Fund,Unknown,Unknown
@@ -4313,7 +4314,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00013LLL.BO,Edelweiss Arbitrage Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P00013LLK.BO,Edelweiss Arbitrage Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P00013LLI.BO,Edelweiss Arbitrage Fund,Edelweiss Mutual Fund,Unknown,Unknown
-,Franklin India Arbitrage Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
+0P0001U198.BO,Franklin India Arbitrage Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
 0P0001U199.BO,Franklin India Arbitrage Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
 0P0001U19B.BO,Franklin India Arbitrage Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
 0P0001U19C.BO,Franklin India Arbitrage Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
@@ -4388,7 +4389,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00035UCX.BO,ICICI Prudential Balanced Hybrid Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P0000N0BA.BO,BANDHAN CONSERVATIVE HYBRID FUND,Bandhan Mutual Fund,Unknown,Unknown
 0P0000N0B9.BO,BANDHAN CONSERVATIVE HYBRID FUND,Bandhan Mutual Fund,Unknown,Unknown
-0P0000VCD1.BO,BANDHAN CONSERVATIVE HYBRID FUND,Bandhan Mutual Fund,Unknown,Unknown
+,BANDHAN CONSERVATIVE HYBRID FUND,Bandhan Mutual Fund,Unknown,Unknown
 0P0000XV0U.BO,BANDHAN CONSERVATIVE HYBRID FUND,Bandhan Mutual Fund,Unknown,Unknown
 0P0000XV0T.BO,BANDHAN CONSERVATIVE HYBRID FUND,Bandhan Mutual Fund,Unknown,Unknown
 0P0000XV0V.BO,BANDHAN CONSERVATIVE HYBRID FUND,Bandhan Mutual Fund,Unknown,Unknown
@@ -4488,7 +4489,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001PHMO.BO,Franklin India Balanced Advantage Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
 0P0001PHMK.BO,Franklin India Balanced Advantage Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
 0P0001PHMN.BO,Franklin India Balanced Advantage Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
-,HDFC Balanced Advantage Fund,HDFC Mutual Fund,Unknown,Unknown
+0P0001EI15.BO,HDFC Balanced Advantage Fund,HDFC Mutual Fund,Unknown,Unknown
 0P0001EI12.BO,HDFC Balanced Advantage Fund,HDFC Mutual Fund,Unknown,Unknown
 0P0001EI13.BO,HDFC Balanced Advantage Fund,HDFC Mutual Fund,Unknown,Unknown
 0P0001EI10.BO,HDFC Balanced Advantage Fund,HDFC Mutual Fund,Unknown,Unknown
@@ -4507,7 +4508,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001DZDR.BO,Kotak Balanced Advantage Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0001DZDP.BO,Kotak Balanced Advantage Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0001DZDS.BO,Kotak Balanced Advantage Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
-,Kotak Balanced Advantage Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
+0P0001DZDO.BO,Kotak Balanced Advantage Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0001NLL3.BO,LIC MF Balanced Advantage Fund,LIC Mutual Fund,Unknown,Unknown
 0P0001NLL4.BO,LIC MF Balanced Advantage Fund,LIC Mutual Fund,Unknown,Unknown
 0P0001NLL6.BO,LIC MF Balanced Advantage Fund,LIC Mutual Fund,Unknown,Unknown
@@ -4619,7 +4620,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 ,Nippon India Equity Savings Fund (Existing number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
 ,Nippon India Equity Savings Fund (Existing number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
 ,Nippon India Equity Savings Fund (Existing number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
-08DPD.BO,Nippon India Equity Savings Fund (Existing number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
+,Nippon India Equity Savings Fund (Existing number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
 08MPD.BO,Nippon India Equity Savings Fund (Existing number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
 ,Nippon India Equity Savings Fund (Existing number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
 0P0001664B.BO,Nippon India Equity Savings Fund (Existing number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
@@ -4686,8 +4687,8 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001QB6Q.BO,Aditya Birla Sun Life Multi Asset Allocation Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0001QB6R.BO,Aditya Birla Sun Life Multi Asset Allocation Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0001QB6T.BO,Aditya Birla Sun Life Multi Asset Allocation Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
-,Aditya Birla Sun Life Multi Asset Allocation Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
-0P0001SWYY.BO,Bajaj Finserv Multi Asset Allocation Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
+0P0001QB6U.BO,Aditya Birla Sun Life Multi Asset Allocation Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
+,Bajaj Finserv Multi Asset Allocation Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
 0P0001SWYZ.BO,Bajaj Finserv Multi Asset Allocation Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
 0P0001SWZ2.BO,Bajaj Finserv Multi Asset Allocation Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
 0P0001SWZ3.BO,Bajaj Finserv Multi Asset Allocation Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
@@ -4723,14 +4724,10 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001UL1B.BO,LIC MF Multi Asset Allocation Fund,LIC Mutual Fund,Unknown,Unknown
 0P0001UL1D.BO,LIC MF Multi Asset Allocation Fund,LIC Mutual Fund,Unknown,Unknown
 0P0001UL1E.BO,LIC MF Multi Asset Allocation Fund,LIC Mutual Fund,Unknown,Unknown
-0P0001KHB2.BO,Nippon India Multi Asset Allocation Fund,Nippon India Mutual Fund,Unknown,Unknown
-0P0001KHB3.BO,Nippon India Multi Asset Allocation Fund,Nippon India Mutual Fund,Unknown,Unknown
-0P0001KHB6.BO,Nippon India Multi Asset Allocation Fund,Nippon India Mutual Fund,Unknown,Unknown
-0P0001KHB5.BO,Nippon India Multi Asset Allocation Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001Y7CX.BO,PGIM India Multi Asset Allocation Fund,PGIM India Mutual Fund,Unknown,Unknown
 0P0001Y7CY.BO,PGIM India Multi Asset Allocation Fund,PGIM India Mutual Fund,Unknown,Unknown
 0P0001Y7D0.BO,PGIM India Multi Asset Allocation Fund,PGIM India Mutual Fund,Unknown,Unknown
-0P0001Y7D1.BO,PGIM India Multi Asset Allocation Fund,PGIM India Mutual Fund,Unknown,Unknown
+,PGIM India Multi Asset Allocation Fund,PGIM India Mutual Fund,Unknown,Unknown
 0P0000XW4B.BO,Quant Multi Asset Allocation Fund,quant Mutual Fund,Unknown,Unknown
 0P00005VC4.BO,Quant Multi Asset Allocation Fund,quant Mutual Fund,Unknown,Unknown
 0P00005VC5.BO,Quant Multi Asset Allocation Fund,quant Mutual Fund,Unknown,Unknown
@@ -4860,7 +4857,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 ,Nippon India Aggressive Hybrid Fund (Existing Number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
 11AMD.BO,Nippon India Aggressive Hybrid Fund (Existing Number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
 11AQD.BO,Nippon India Aggressive Hybrid Fund (Existing Number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
-,Nippon India Aggressive Hybrid Fund (Existing Number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
+11DPD.BO,Nippon India Aggressive Hybrid Fund (Existing Number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
 11MPD.BO,Nippon India Aggressive Hybrid Fund (Existing Number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
 11QPD.BO,Nippon India Aggressive Hybrid Fund (Existing Number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
 0P0000XVFN.BO,Nippon India Aggressive Hybrid Fund (Existing Number of Segregated Portfolios - 2),Nippon India Mutual Fund,Unknown,Unknown
@@ -4906,7 +4903,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0000XWAM.BO,ICICI Prudential Arbitrage Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P0000XWAL.BO,ICICI Prudential Arbitrage Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P00008TN2.BO,ICICI Prudential Arbitrage Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
-0P00008TN1.BO,ICICI Prudential Arbitrage Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
+,ICICI Prudential Arbitrage Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 ,ICICI Prudential Arbitrage Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 ,ICICI Prudential Arbitrage Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 ,ICICI Prudential Arbitrage Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
@@ -5019,7 +5016,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001HRH0.BO,Shriram Balanced Advantage Fund,Shriram Mutual Fund,Unknown,Unknown
 0P0001HRGZ.BO,Shriram Balanced Advantage Fund,Shriram Mutual Fund,Unknown,Unknown
 0P0000XVD4.BO,Sundaram Dynamic Asset Allocation Fund (Formerly Known as Sundaram Balanced Advantage Fund),Sundaram Mutual Fund,Unknown,Unknown
-,Sundaram Dynamic Asset Allocation Fund (Formerly Known as Sundaram Balanced Advantage Fund),Sundaram Mutual Fund,Unknown,Unknown
+0P0000XVCX.BO,Sundaram Dynamic Asset Allocation Fund (Formerly Known as Sundaram Balanced Advantage Fund),Sundaram Mutual Fund,Unknown,Unknown
 0P0000RWQE.BO,Sundaram Dynamic Asset Allocation Fund (Formerly Known as Sundaram Balanced Advantage Fund),Sundaram Mutual Fund,Unknown,Unknown
 0P0000RWQF.BO,Sundaram Dynamic Asset Allocation Fund (Formerly Known as Sundaram Balanced Advantage Fund),Sundaram Mutual Fund,Unknown,Unknown
 0P0001RCLE.BO,UTI Balanced Advantage Fund,UTI Mutual Fund,Unknown,Unknown
@@ -5083,7 +5080,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0000N5I2.BO,Canara Robeco Conservative Hybrid Fund,Canara Robeco Mutual Fund,Unknown,Unknown
 0P0000XW25.BO,DSP Conservative Hybrid Fund,DSP Mutual Fund,Unknown,Unknown
 0P0000XW26.BO,DSP Conservative Hybrid Fund,DSP Mutual Fund,Unknown,Unknown
-0P0000XW27.BO,DSP Conservative Hybrid Fund,DSP Mutual Fund,Unknown,Unknown
+,DSP Conservative Hybrid Fund,DSP Mutual Fund,Unknown,Unknown
 0P00005V9Y.BO,DSP Conservative Hybrid Fund,DSP Mutual Fund,Unknown,Unknown
 0P00005V9Z.BO,DSP Conservative Hybrid Fund,DSP Mutual Fund,Unknown,Unknown
 0P00005V9V.BO,DSP Conservative Hybrid Fund,DSP Mutual Fund,Unknown,Unknown
@@ -5128,7 +5125,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00016KOW.BO,Axis Equity Savings Fund,Axis Mutual Fund,Unknown,Unknown
 0P00016KOX.BO,Axis Equity Savings Fund,Axis Mutual Fund,Unknown,Unknown
 0P00016KOY.BO,Axis Equity Savings Fund,Axis Mutual Fund,Unknown,Unknown
-,Axis Equity Savings Fund,Axis Mutual Fund,Unknown,Unknown
+0P00018BOR.BO,Axis Equity Savings Fund,Axis Mutual Fund,Unknown,Unknown
 0P0001HZ18.BO,Baroda BNP Paribas Equity Savings Fund,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 ,Baroda BNP Paribas Equity Savings Fund,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 0P0001HZ1B.BO,Baroda BNP Paribas Equity Savings Fund,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
@@ -5162,7 +5159,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001EBW3.BO,UTI - Equity Savings Fund,UTI Mutual Fund,Unknown,Unknown
 0P0001EBW5.BO,UTI - Equity Savings Fund,UTI Mutual Fund,Unknown,Unknown
 0P0001UQLY.BO,WhiteOak Capital Equity Savings Fund,WhiteOak Capital Mutual Fund,Unknown,Unknown
-,WhiteOak Capital Equity Savings Fund,WhiteOak Capital Mutual Fund,Unknown,Unknown
+0P0006B7M7.BO,WhiteOak Capital Equity Savings Fund,WhiteOak Capital Mutual Fund,Unknown,Unknown
 0P0001UQLZ.BO,WhiteOak Capital Equity Savings Fund,WhiteOak Capital Mutual Fund,Unknown,Unknown
 0P0006B7M9.BO,WhiteOak Capital Equity Savings Fund,WhiteOak Capital Mutual Fund,Unknown,Unknown
 0P0001X4UC.BO,360 ONE Multi Asset Allocation Fund,360 ONE Mutual Fund,Unknown,Unknown
@@ -5183,7 +5180,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001V7BW.BO,Canara Robeco Multi Asset Allocation Fund,Canara Robeco Mutual Fund,Unknown,Unknown
 0P0001RJBZ.BO,DSP Multi Asset Allocation Fund,DSP Mutual Fund,Unknown,Unknown
 0P0001RJC0.BO,DSP Multi Asset Allocation Fund,DSP Mutual Fund,Unknown,Unknown
-0P0001RJC2.BO,DSP Multi Asset Allocation Fund,DSP Mutual Fund,Unknown,Unknown
+,DSP Multi Asset Allocation Fund,DSP Mutual Fund,Unknown,Unknown
 0P0001RJC3.BO,DSP Multi Asset Allocation Fund,DSP Mutual Fund,Unknown,Unknown
 0P0001XES5.BO,Groww Multi Asset Allocation Fund,Groww Mutual Fund,Unknown,Unknown
 0P0001XES6.BO,Groww Multi Asset Allocation Fund,Groww Mutual Fund,Unknown,Unknown
@@ -5223,6 +5220,10 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001S5SR.BO,Mirae Asset Multi Asset Allocation Fund,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001S5ST.BO,Mirae Asset Multi Asset Allocation Fund,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001S5SU.BO,Mirae Asset Multi Asset Allocation Fund,Mirae Asset Mutual Fund,Unknown,Unknown
+0P0001KHB2.BO,Nippon India Multi Asset Allocation Fund,Nippon India Mutual Fund,Unknown,Unknown
+0P0001KHB3.BO,Nippon India Multi Asset Allocation Fund,Nippon India Mutual Fund,Unknown,Unknown
+0P0001KHB6.BO,Nippon India Multi Asset Allocation Fund,Nippon India Mutual Fund,Unknown,Unknown
+0P0001KHB5.BO,Nippon India Multi Asset Allocation Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001U3KS.BO,Samco Multi Asset Allocation Fund,Samco Mutual Fund,Unknown,Unknown
 0P0001U3KT.BO,Samco Multi Asset Allocation Fund,Samco Mutual Fund,Unknown,Unknown
 0P0001RHEE.BO,Shriram Multi Asset Allocation Fund,Shriram Mutual Fund,Unknown,Unknown
@@ -5601,12 +5602,12 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00011WHN.BO,UTI Banking & PSU Debt Fund,UTI Mutual Fund,Unknown,Unknown
 0P00011WHP.BO,UTI Banking & PSU Debt Fund,UTI Mutual Fund,Unknown,Unknown
 0P0001AG9U.BO,UTI Banking & PSU Debt Fund,UTI Mutual Fund,Unknown,Unknown
-0P00017AU9.BO,UTI Banking & PSU Debt Fund,UTI Mutual Fund,Unknown,Unknown
+0P00015FZN.BO,UTI Banking & PSU Debt Fund,UTI Mutual Fund,Unknown,Unknown
 0P0001965H.BO,UTI Banking & PSU Debt Fund,UTI Mutual Fund,Unknown,Unknown
 0P00018JEE.BO,UTI Banking & PSU Debt Fund,UTI Mutual Fund,Unknown,Unknown
 0P00011WHO.BO,UTI Banking & PSU Debt Fund,UTI Mutual Fund,Unknown,Unknown
 0P000184G2.BO,UTI Banking & PSU Debt Fund,UTI Mutual Fund,Unknown,Unknown
-0P00015FZN.BO,UTI Banking & PSU Debt Fund,UTI Mutual Fund,Unknown,Unknown
+0P00017AU9.BO,UTI Banking & PSU Debt Fund,UTI Mutual Fund,Unknown,Unknown
 0P00011WHQ.BO,UTI Banking & PSU Debt Fund,UTI Mutual Fund,Unknown,Unknown
 0P0001ANS6.BO,AXIS Corporate Bond Fund,Axis Mutual Fund,Unknown,Unknown
 0P0001ANS8.BO,AXIS Corporate Bond Fund,Axis Mutual Fund,Unknown,Unknown
@@ -5767,7 +5768,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 ,Baroda BNP Paribas Dynamic Term Fund,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 0P0000XVYS.BO,Baroda BNP Paribas Dynamic Term Fund,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 ,Baroda BNP Paribas Dynamic Term Fund,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
-0P0000XVYU.BO,Baroda BNP Paribas Dynamic Term Fund,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
+,Baroda BNP Paribas Dynamic Term Fund,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 0P0000XVYV.BO,Baroda BNP Paribas Dynamic Term Fund,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 ,Baroda BNP Paribas Dynamic Term Fund,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 ,Baroda BNP Paribas Dynamic Term Fund,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
@@ -5931,7 +5932,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 ,BANDHAN FLOATING INTEREST RATES FUND,Bandhan Mutual Fund,Unknown,Unknown
 0P0001LMNV.BO,BANDHAN FLOATING INTEREST RATES FUND,Bandhan Mutual Fund,Unknown,Unknown
 0P0001LMNW.BO,BANDHAN FLOATING INTEREST RATES FUND,Bandhan Mutual Fund,Unknown,Unknown
-,BANDHAN FLOATING INTEREST RATES FUND,Bandhan Mutual Fund,Unknown,Unknown
+0P0001LMNZ.BO,BANDHAN FLOATING INTEREST RATES FUND,Bandhan Mutual Fund,Unknown,Unknown
 0P0001LMNX.BO,BANDHAN FLOATING INTEREST RATES FUND,Bandhan Mutual Fund,Unknown,Unknown
 ,BANDHAN FLOATING INTEREST RATES FUND,Bandhan Mutual Fund,Unknown,Unknown
 0P0001LMNJ.BO,BANDHAN FLOATING INTEREST RATES FUND,Bandhan Mutual Fund,Unknown,Unknown
@@ -6034,7 +6035,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0000XVTB.BO,Axis Gilt Fund,Axis Mutual Fund,Unknown,Unknown
 0P0000V2QE.BO,Axis Gilt Fund,Axis Mutual Fund,Unknown,Unknown
 0P0000V2QG.BO,Axis Gilt Fund,Axis Mutual Fund,Unknown,Unknown
-,Axis Gilt Fund,Axis Mutual Fund,Unknown,Unknown
+0P0000V2QF.BO,Axis Gilt Fund,Axis Mutual Fund,Unknown,Unknown
 0P0000XVV4.BO,BARODA BNP PARIBAS GILT FUND,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 0P0000XY0C.BO,BARODA BNP PARIBAS GILT FUND,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 0P00005V6S.BO,BARODA BNP PARIBAS GILT FUND,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
@@ -6070,7 +6071,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0000XVGW.BO,Invesco India Gilt Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0000XVH3.BO,Invesco India Gilt Fund,Invesco Mutual Fund,Unknown,Unknown
 ,Invesco India Gilt Fund,Invesco Mutual Fund,Unknown,Unknown
-,Invesco India Gilt Fund,Invesco Mutual Fund,Unknown,Unknown
+0P0000XVGY.BO,Invesco India Gilt Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0000CN6X.BO,Invesco India Gilt Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0000CN6Q.BO,Invesco India Gilt Fund,Invesco Mutual Fund,Unknown,Unknown
 ,Invesco India Gilt Fund,Invesco Mutual Fund,Unknown,Unknown
@@ -6087,7 +6088,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00005UW7.BO,Tata Gilt Fund,Tata Mutual Fund,Unknown,Unknown
 0P00005UW8.BO,Tata Gilt Fund,Tata Mutual Fund,Unknown,Unknown
 0P0000XVOV.BO,Tata Gilt Fund,Tata Mutual Fund,Unknown,Unknown
-,UTI - Gilt Fund,UTI Mutual Fund,Unknown,Unknown
+0P0000XVSZ.BO,UTI - Gilt Fund,UTI Mutual Fund,Unknown,Unknown
 0P00005WKE.BO,UTI - Gilt Fund,UTI Mutual Fund,Unknown,Unknown
 0P00005WKG.BO,UTI - Gilt Fund,UTI Mutual Fund,Unknown,Unknown
 0P00005WKI.BO,UTI - Gilt Fund,UTI Mutual Fund,Unknown,Unknown
@@ -6126,12 +6127,12 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 ,ASK Liquid Fund,Unknown,Unknown,Unknown
 0P00036V7V.BO,ASK Liquid Fund,Unknown,Unknown,Unknown
 0P00036V7Z.BO,ASK Liquid Fund,Unknown,Unknown,Unknown
-0P00036V7X.BO,ASK Liquid Fund,Unknown,Unknown,Unknown
+,ASK Liquid Fund,Unknown,Unknown,Unknown
 ,Axis Liquid Fund,Axis Mutual Fund,Unknown,Unknown
 ,Axis Liquid Fund,Axis Mutual Fund,Unknown,Unknown
 0P0000XVUB.BO,Axis Liquid Fund,Axis Mutual Fund,Unknown,Unknown
 0P0000Y0I9.BO,Axis Liquid Fund,Axis Mutual Fund,Unknown,Unknown
-,Axis Liquid Fund,Axis Mutual Fund,Unknown,Unknown
+0P0000Y1BR.BO,Axis Liquid Fund,Axis Mutual Fund,Unknown,Unknown
 ,Axis Liquid Fund,Axis Mutual Fund,Unknown,Unknown
 0P0000M0QV.BO,Axis Liquid Fund,Axis Mutual Fund,Unknown,Unknown
 0P0000M0QX.BO,Axis Liquid Fund,Axis Mutual Fund,Unknown,Unknown
@@ -6156,7 +6157,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00005V6X.BO,BARODA BNP PARIBAS LIQUID FUND,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 ,BARODA BNP PARIBAS LIQUID FUND,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 ,Canara Robeco Liquid Fund,Canara Robeco Mutual Fund,Unknown,Unknown
-0P0000XW0R.BO,Canara Robeco Liquid Fund,Canara Robeco Mutual Fund,Unknown,Unknown
+,Canara Robeco Liquid Fund,Canara Robeco Mutual Fund,Unknown,Unknown
 0P0000XW0P.BO,Canara Robeco Liquid Fund,Canara Robeco Mutual Fund,Unknown,Unknown
 0P0000XW0S.BO,Canara Robeco Liquid Fund,Canara Robeco Mutual Fund,Unknown,Unknown
 0P0000XW0T.BO,Canara Robeco Liquid Fund,Canara Robeco Mutual Fund,Unknown,Unknown
@@ -6176,7 +6177,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00005V9Q.BO,DSP Liquid Fund,DSP Mutual Fund,Unknown,Unknown
 0P00005V9R.BO,DSP Liquid Fund,DSP Mutual Fund,Unknown,Unknown
 ,DSP Liquid Fund,DSP Mutual Fund,Unknown,Unknown
-,Groww Liquid Fund,Groww Mutual Fund,Unknown,Unknown
+0P0000XV1V.BO,Groww Liquid Fund,Groww Mutual Fund,Unknown,Unknown
 ,Groww Liquid Fund,Groww Mutual Fund,Unknown,Unknown
 0P0000UJI5.BO,Groww Liquid Fund,Groww Mutual Fund,Unknown,Unknown
 0P00019PNE.BO,Groww Liquid Fund,Groww Mutual Fund,Unknown,Unknown
@@ -6272,7 +6273,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0000XX0R.BO,UTI - Liquid Fund,UTI Mutual Fund,Unknown,Unknown
 0P00018T8Q.BO,UTI - Liquid Fund,UTI Mutual Fund,Unknown,Unknown
 ,UTI - Liquid Fund,UTI Mutual Fund,Unknown,Unknown
-0P0001BBI1.BO,UTI - Liquid Fund,UTI Mutual Fund,Unknown,Unknown
+,UTI - Liquid Fund,UTI Mutual Fund,Unknown,Unknown
 0P00005WL2.BO,UTI - Liquid Fund,UTI Mutual Fund,Unknown,Unknown
 0P00005WKW.BO,UTI - Liquid Fund,UTI Mutual Fund,Unknown,Unknown
 0P00015EXX.BO,UTI - Liquid Fund,UTI Mutual Fund,Unknown,Unknown
@@ -6314,7 +6315,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001SJ97.BO,BANDHAN LONG TERM FUND,Bandhan Mutual Fund,Unknown,Unknown
 0P0001U54I.BO,Franklin India Long Term Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
 0P0001U54J.BO,Franklin India Long Term Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
-,Franklin India Long Term Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
+0P0001U54L.BO,Franklin India Long Term Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
 0P0001U54M.BO,Franklin India Long Term Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
 0P0001QARF.BO,HDFC Long Term Fund,HDFC Mutual Fund,Unknown,Unknown
 0P0001QARC.BO,HDFC Long Term Fund,HDFC Mutual Fund,Unknown,Unknown
@@ -6372,13 +6373,13 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0000K1D7.BO,Aditya Birla Sun Life Medium Term Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0000K1D6.BO,Aditya Birla Sun Life Medium Term Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0000K1D3.BO,Aditya Birla Sun Life Medium Term Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
-,Axis Medium Term Fund,Axis Mutual Fund,Unknown,Unknown
+0P0000XVTZ.BO,Axis Medium Term Fund,Axis Mutual Fund,Unknown,Unknown
 0P00016A5R.BO,Axis Medium Term Fund,Axis Mutual Fund,Unknown,Unknown
 0P0000XY0W.BO,Axis Medium Term Fund,Axis Mutual Fund,Unknown,Unknown
 ,Axis Medium Term Fund,Axis Mutual Fund,Unknown,Unknown
 0P0000VONT.BO,Axis Medium Term Fund,Axis Mutual Fund,Unknown,Unknown
 0P0000VONY.BO,Axis Medium Term Fund,Axis Mutual Fund,Unknown,Unknown
-,Axis Medium Term Fund,Axis Mutual Fund,Unknown,Unknown
+0P0000VONX.BO,Axis Medium Term Fund,Axis Mutual Fund,Unknown,Unknown
 0P0000XZS2.BO,Bandhan Medium Term Fund,Bandhan Mutual Fund,Unknown,Unknown
 ,Bandhan Medium Term Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0000XY0R.BO,Bandhan Medium Term Fund,Bandhan Mutual Fund,Unknown,Unknown
@@ -6489,7 +6490,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00005V5D.BO,Aditya Birla Sun Life Medium to Long Term Fund,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0000Y4II.BO,Bandhan Medium to Long Term Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0000XV19.BO,Bandhan Medium to Long Term Fund,Bandhan Mutual Fund,Unknown,Unknown
-,Bandhan Medium to Long Term Fund,Bandhan Mutual Fund,Unknown,Unknown
+0P0000XXT7.BO,Bandhan Medium to Long Term Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P000148OI.BO,Bandhan Medium to Long Term Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0000XYEH.BO,Bandhan Medium to Long Term Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P00005VGZ.BO,Bandhan Medium to Long Term Fund,Bandhan Mutual Fund,Unknown,Unknown
@@ -6528,7 +6529,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0000INY9.BO,ICICI Prudential Medium to Long Term Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P00015HCQ.BO,ICICI Prudential Medium to Long Term Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P0000INYO.BO,ICICI Prudential Medium to Long Term Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
-0P0000JXGM.BO,ICICI Prudential Medium to Long Term Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
+,ICICI Prudential Medium to Long Term Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 ,JM Medium to Long Term Fund,JM Financial Mutual Fund,Unknown,Unknown
 0P0000XV4G.BO,JM Medium to Long Term Fund,JM Financial Mutual Fund,Unknown,Unknown
 0P0000XV4F.BO,JM Medium to Long Term Fund,JM Financial Mutual Fund,Unknown,Unknown
@@ -6596,7 +6597,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001I398.BO,Axis Money Market Fund,Axis Mutual Fund,Unknown,Unknown
 0P0001I399.BO,Axis Money Market Fund,Axis Mutual Fund,Unknown,Unknown
 0P0001RBZ7.BO,Bajaj Finserv Money Market Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
-,Bajaj Finserv Money Market Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
+0P0001RBZD.BO,Bajaj Finserv Money Market Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
 0P0001RBZ8.BO,Bajaj Finserv Money Market Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
 0P00036Y15.BO,Bajaj Finserv Money Market Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
 0P0001RBZA.BO,Bajaj Finserv Money Market Fund,Bajaj Finserv Mutual Fund,Unknown,Unknown
@@ -6621,6 +6622,13 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00005V9I.BO,DSP Money Market Fund,DSP Mutual Fund,Unknown,Unknown
 ,DSP Money Market Fund,DSP Mutual Fund,Unknown,Unknown
 0P00005V9L.BO,DSP Money Market Fund,DSP Mutual Fund,Unknown,Unknown
+,Edelweiss Money Market Fund,Edelweiss Mutual Fund,Unknown,Unknown
+0P0000XV55.BO,Edelweiss Money Market Fund,Edelweiss Mutual Fund,Unknown,Unknown
+0P000125VE.BO,Edelweiss Money Market Fund,Edelweiss Mutual Fund,Unknown,Unknown
+0P0000IUMH.BO,Edelweiss Money Market Fund,Edelweiss Mutual Fund,Unknown,Unknown
+0P0000X427.BO,Edelweiss Money Market Fund,Edelweiss Mutual Fund,Unknown,Unknown
+0P0000IUTU.BO,Edelweiss Money Market Fund,Edelweiss Mutual Fund,Unknown,Unknown
+0P0000IUH5.BO,Edelweiss Money Market Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P0001Y6XU.BO,Groww Money Market Fund,Groww Mutual Fund,Unknown,Unknown
 0P0001Y6XW.BO,Groww Money Market Fund,Groww Mutual Fund,Unknown,Unknown
 0P0001Y6XV.BO,Groww Money Market Fund,Groww Mutual Fund,Unknown,Unknown
@@ -6732,14 +6740,14 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 ,HSBC Overnight Fund,HSBC Mutual Fund,Unknown,Unknown
 ,HSBC Overnight Fund,HSBC Mutual Fund,Unknown,Unknown
 ,Invesco India Overnight Fund,Invesco Mutual Fund,Unknown,Unknown
-,Invesco India Overnight Fund,Invesco Mutual Fund,Unknown,Unknown
+0P0001J1BM.BO,Invesco India Overnight Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0001J1BN.BO,Invesco India Overnight Fund,Invesco Mutual Fund,Unknown,Unknown
 ,Invesco India Overnight Fund,Invesco Mutual Fund,Unknown,Unknown
 ,Invesco India Overnight Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0001J1BR.BO,Invesco India Overnight Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0001J1BS.BO,Invesco India Overnight Fund,Invesco Mutual Fund,Unknown,Unknown
 ,Invesco India Overnight Fund,Invesco Mutual Fund,Unknown,Unknown
-0P0001W6ZZ.BO,JioBlackRock Overnight Fund,Unknown,Unknown,Unknown
+,JioBlackRock Overnight Fund,Unknown,Unknown,Unknown
 0P00037G09.BO,JioBlackRock Overnight Fund,Unknown,Unknown,Unknown
 ,JioBlackRock Overnight Fund,Unknown,Unknown,Unknown
 ,JM Overnight Fund,JM Financial Mutual Fund,Unknown,Unknown
@@ -6819,7 +6827,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001DC8F.BO,Bandhan Short Term Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P00009NHB.BO,Bandhan Short Term Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P000159AM.BO,Bandhan Short Term Fund,Bandhan Mutual Fund,Unknown,Unknown
-,Bandhan Short Term Fund,Bandhan Mutual Fund,Unknown,Unknown
+0P0001DC8D.BO,Bandhan Short Term Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0000XVZP.BO,BANK OF INDIA SHORT TERM FUND,Bank of India Mutual Fund,Unknown,Unknown
 0P0000Y1QB.BO,BANK OF INDIA SHORT TERM FUND,Bank of India Mutual Fund,Unknown,Unknown
 0P00017EM3.BO,BANK OF INDIA SHORT TERM FUND,Bank of India Mutual Fund,Unknown,Unknown
@@ -6862,7 +6870,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00036QE8.BO,Franklin India Short Term Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
 0P00036QEB.BO,Franklin India Short Term Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
 0P00036QEC.BO,Franklin India Short Term Fund,Franklin Templeton Mutual Fund,Unknown,Unknown
-,Groww Short Term Fund,Groww Mutual Fund,Unknown,Unknown
+0P0000ZK6S.BO,Groww Short Term Fund,Groww Mutual Fund,Unknown,Unknown
 0P0000ZK6V.BO,Groww Short Term Fund,Groww Mutual Fund,Unknown,Unknown
 0P00017I1L.BO,Groww Short Term Fund,Groww Mutual Fund,Unknown,Unknown
 0P0000ZK6X.BO,Groww Short Term Fund,Groww Mutual Fund,Unknown,Unknown
@@ -6877,7 +6885,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00015412.BO,HDFC Short Term Fund,HDFC Mutual Fund,Unknown,Unknown
 0P00015413.BO,HDFC Short Term Fund,HDFC Mutual Fund,Unknown,Unknown
 0P0000USZD.BO,HSBC Short Term Fund,HSBC Mutual Fund,Unknown,Unknown
-0P0000USZF.BO,HSBC Short Term Fund,HSBC Mutual Fund,Unknown,Unknown
+,HSBC Short Term Fund,HSBC Mutual Fund,Unknown,Unknown
 0P00015OOE.BO,HSBC Short Term Fund,HSBC Mutual Fund,Unknown,Unknown
 0P0000XV8I.BO,HSBC Short Term Fund,HSBC Mutual Fund,Unknown,Unknown
 0P0000XV8F.BO,HSBC Short Term Fund,HSBC Mutual Fund,Unknown,Unknown
@@ -6926,7 +6934,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001LNTM.BO,Mahindra Manulife Short Term Fund,Mahindra Manulife Mutual Fund,Unknown,Unknown
 0P0001LNTP.BO,Mahindra Manulife Short Term Fund,Mahindra Manulife Mutual Fund,Unknown,Unknown
 0P0001LNTQ.BO,Mahindra Manulife Short Term Fund,Mahindra Manulife Mutual Fund,Unknown,Unknown
-0P0001CQQK.BO,Mirae Asset Short Term Fund,Mirae Asset Mutual Fund,Unknown,Unknown
+,Mirae Asset Short Term Fund,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001CQQL.BO,Mirae Asset Short Term Fund,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001CQQH.BO,Mirae Asset Short Term Fund,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001CQQI.BO,Mirae Asset Short Term Fund,Mirae Asset Mutual Fund,Unknown,Unknown
@@ -6989,7 +6997,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0000KXQU.BO,UTI Short Term Fund,UTI Mutual Fund,Unknown,Unknown
 0P00015TB9.BO,UTI Short Term Fund,UTI Mutual Fund,Unknown,Unknown
 0P0000ZRWR.BO,UTI Short Term Fund,UTI Mutual Fund,Unknown,Unknown
-,UTI Short Term Fund,UTI Mutual Fund,Unknown,Unknown
+0P0000CN9L.BO,UTI Short Term Fund,UTI Mutual Fund,Unknown,Unknown
 0P0000CNAT.BO,UTI Short Term Fund,UTI Mutual Fund,Unknown,Unknown
 0P00017C95.BO,UTI Short Term Fund,UTI Mutual Fund,Unknown,Unknown
 0P00014D1F.BO,UTI Short Term Fund,UTI Mutual Fund,Unknown,Unknown
@@ -7075,7 +7083,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0000XVHN.BO,Invesco India Ultra Short Term Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0000XVHK.BO,Invesco India Ultra Short Term Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0000XVHP.BO,Invesco India Ultra Short Term Fund,Invesco Mutual Fund,Unknown,Unknown
-0P00036TLR.BO,Invesco India Ultra Short Term Fund,Invesco Mutual Fund,Unknown,Unknown
+,Invesco India Ultra Short Term Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0000RZA3.BO,Invesco India Ultra Short Term Fund,Invesco Mutual Fund,Unknown,Unknown
 ,Invesco India Ultra Short Term Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0000RZA0.BO,Invesco India Ultra Short Term Fund,Invesco Mutual Fund,Unknown,Unknown
@@ -7096,7 +7104,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 ,ITI Ultra Short Term Fund,ITI Mutual Fund,Unknown,Unknown
 0P00036UOG.BO,Kotak Ultra Short Term Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 ,Kotak Ultra Short Term Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
-0P00036UOH.BO,Kotak Ultra Short Term Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
+,Kotak Ultra Short Term Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 ,Kotak Ultra Short Term Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P00005WT3.BO,Kotak Ultra Short Term Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0000XV5Z.BO,Kotak Ultra Short Term Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
@@ -7255,7 +7263,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00005V3F.BO,BARODA BNP PARIBAS ULTRA SHORT TO SHORT TERM FUND,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 0P0000XVZ5.BO,BARODA BNP PARIBAS ULTRA SHORT TO SHORT TERM FUND,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 0P0000XVZ6.BO,BARODA BNP PARIBAS ULTRA SHORT TO SHORT TERM FUND,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
-,BARODA BNP PARIBAS ULTRA SHORT TO SHORT TERM FUND,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
+0P0000XVZ7.BO,BARODA BNP PARIBAS ULTRA SHORT TO SHORT TERM FUND,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 ,BARODA BNP PARIBAS ULTRA SHORT TO SHORT TERM FUND,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 0P00005X18.BO,BARODA BNP PARIBAS ULTRA SHORT TO SHORT TERM FUND,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
 0P00005X19.BO,BARODA BNP PARIBAS ULTRA SHORT TO SHORT TERM FUND,Baroda BNP Paribas Mutual Fund,Unknown,Unknown
@@ -7509,7 +7517,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001QMK3.BO,Invesco India Nifty G-sec Sep 2032 Index Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0001QMK4.BO,Invesco India Nifty G-sec Sep 2032 Index Fund,Invesco Mutual Fund,Unknown,Unknown
 0P0001QMK5.BO,Invesco India Nifty G-sec Sep 2032 Index Fund,Invesco Mutual Fund,Unknown,Unknown
-,JioBlackRock Nifty 8-13 yr G-Sec Index Fund,Unknown,Unknown,Unknown
+0P0001X71A.BO,JioBlackRock Nifty 8-13 yr G-Sec Index Fund,Unknown,Unknown,Unknown
 0P00037576.BO,JioBlackRock Nifty 8-13 yr G-Sec Index Fund,Unknown,Unknown,Unknown
 0P0001PUN4.BO,Mirae Asset CRISIL IBX Gilt Index - April 2033 Index Fund,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001PUN5.BO,Mirae Asset CRISIL IBX Gilt Index - April 2033 Index Fund,Mirae Asset Mutual Fund,Unknown,Unknown
@@ -7527,6 +7535,8 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001QN7O.BO,Mirae Asset Nifty SDL June 2028 Index Fund,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001QN7Q.BO,Mirae Asset Nifty SDL June 2028 Index Fund,Mirae Asset Mutual Fund,Unknown,Unknown
 0P0001QN7R.BO,Mirae Asset Nifty SDL June 2028 Index Fund,Mirae Asset Mutual Fund,Unknown,Unknown
+,Nippon India CRISIL-IBX SDL- June 2037 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
+,Nippon India CRISIL-IBX SDL- June 2037 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P00035ZOU.BO,SBI Crisil - IBX SDL Index - June 2034 Index Fund,SBI Mutual Fund,Unknown,Unknown
 0P00035ZOV.BO,SBI Crisil - IBX SDL Index - June 2034 Index Fund,SBI Mutual Fund,Unknown,Unknown
 0P00035ZOY.BO,SBI Crisil - IBX SDL Index - June 2034 Index Fund,SBI Mutual Fund,Unknown,Unknown
@@ -7706,7 +7716,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0002F1IE.BO,Invesco India Nifty Bank Index Fund,Invesco Mutual Fund,Unknown,Unknown
 0P00037KCO.BO,Invesco India Nifty Chemical Index Fund,Invesco Mutual Fund,Unknown,Unknown
 0P00037KD1.BO,Invesco India Nifty Chemical Index Fund,Invesco Mutual Fund,Unknown,Unknown
-0P00037KDJ.BO,Invesco India Nifty Chemical Index Fund,Invesco Mutual Fund,Unknown,Unknown
+,Invesco India Nifty Chemical Index Fund,Invesco Mutual Fund,Unknown,Unknown
 0P00037KDK.BO,Invesco India Nifty Chemical Index Fund,Invesco Mutual Fund,Unknown,Unknown
 0P00037JOK.BO,Invesco India Nifty India Defence Index Fund,Invesco Mutual Fund,Unknown,Unknown
 0P00037JOQ.BO,Invesco India Nifty India Defence Index Fund,Invesco Mutual Fund,Unknown,Unknown
@@ -7721,7 +7731,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001X71B.BO,JioBlackRock Nifty Smallcap 250 Index Fund,Unknown,Unknown,Unknown
 0P00037573.BO,JioBlackRock Nifty Smallcap 250 Index Fund,Unknown,Unknown,Unknown
 0P00063EKI.BO,Kotak Nifty 500 Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
-,Kotak Nifty 500 Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
+0P00063EKJ.BO,Kotak Nifty 500 Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P00063EKL.BO,Kotak Nifty 500 Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P00063EKM.BO,Kotak Nifty 500 Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P00036TOD.BO,Kotak Nifty Bank Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
@@ -8088,10 +8098,6 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001VG39.BO,Nippon India Income Plus Arbitrage Active Fund of Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001VG38.BO,Nippon India Income Plus Arbitrage Active Fund of Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001VG35.BO,Nippon India Income Plus Arbitrage Active Fund of Fund,Nippon India Mutual Fund,Unknown,Unknown
-0P0001LHSS.BO,Nippon India Multi - Asset Omni FoF,Nippon India Mutual Fund,Unknown,Unknown
-0P0001LHST.BO,Nippon India Multi - Asset Omni FoF,Nippon India Mutual Fund,Unknown,Unknown
-0P0001LHSW.BO,Nippon India Multi - Asset Omni FoF,Nippon India Mutual Fund,Unknown,Unknown
-0P0001LHSV.BO,Nippon India Multi - Asset Omni FoF,Nippon India Mutual Fund,Unknown,Unknown
 0P0001FVNI.BO,Nippon India Nifty Next 50 Junior BeES FoF,Nippon India Mutual Fund,Unknown,Unknown
 0P0001FVNJ.BO,Nippon India Nifty Next 50 Junior BeES FoF,Nippon India Mutual Fund,Unknown,Unknown
 0P0001FVNL.BO,Nippon India Nifty Next 50 Junior BeES FoF,Nippon India Mutual Fund,Unknown,Unknown
@@ -8198,7 +8204,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0000KRAZ.BO,DSP Global Clean Energy Overseas Equity Omni FoF,DSP Mutual Fund,Unknown,Unknown
 0P0000KRBG.BO,DSP Global Clean Energy Overseas Equity Omni FoF,DSP Mutual Fund,Unknown,Unknown
 0P0000XW37.BO,DSP Global Clean Energy Overseas Equity Omni FoF,DSP Mutual Fund,Unknown,Unknown
-,DSP Global Innovation Overseas Equity Omni FoF,DSP Mutual Fund,Unknown,Unknown
+0P0001OBGL.BO,DSP Global Innovation Overseas Equity Omni FoF,DSP Mutual Fund,Unknown,Unknown
 0P0001OBGM.BO,DSP Global Innovation Overseas Equity Omni FoF,DSP Mutual Fund,Unknown,Unknown
 0P0001OBGO.BO,DSP Global Innovation Overseas Equity Omni FoF,DSP Mutual Fund,Unknown,Unknown
 0P0001OBGP.BO,DSP Global Innovation Overseas Equity Omni FoF,DSP Mutual Fund,Unknown,Unknown
@@ -8224,7 +8230,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P00013MFL.BO,Edelweiss Emerging Markets Opportunities Equity Offshore Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P00011XDA.BO,Edelweiss Europe Dynamic Equity Offshore Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P00011XDB.BO,Edelweiss Europe Dynamic Equity Offshore Fund,Edelweiss Mutual Fund,Unknown,Unknown
-,Edelweiss Greater China Equity Off-shore Fund,Edelweiss Mutual Fund,Unknown,Unknown
+0P0000XV5G.BO,Edelweiss Greater China Equity Off-shore Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P0000KYO9.BO,Edelweiss Greater China Equity Off-shore Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P0001J938.BO,Edelweiss US Technology Equity Fund of Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P0001J939.BO,Edelweiss US Technology Equity Fund of Fund,Edelweiss Mutual Fund,Unknown,Unknown
@@ -8264,7 +8270,7 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 0P0001OK0I.BO,Navi NASDAQ100 US Specific Equity Passive FOF,Navi Mutual Fund,Unknown,Unknown
 0P0001ODHD.BO,Navi Total Stock Market US Specific Equity Passive FoF,Navi Mutual Fund,Unknown,Unknown
 0P0001ODHE.BO,Navi Total Stock Market US Specific Equity Passive FoF,Navi Mutual Fund,Unknown,Unknown
-0P0000XW3J.BO,PGIM India Emerging Markets Equity Fund of Fund,PGIM India Mutual Fund,Unknown,Unknown
+,PGIM India Emerging Markets Equity Fund of Fund,PGIM India Mutual Fund,Unknown,Unknown
 ,PGIM India Emerging Markets Equity Fund of Fund,PGIM India Mutual Fund,Unknown,Unknown
 ,PGIM India Emerging Markets Equity Fund of Fund,PGIM India Mutual Fund,Unknown,Unknown
 0P00009PUJ.BO,PGIM India Emerging Markets Equity Fund of Fund,PGIM India Mutual Fund,Unknown,Unknown
@@ -8288,12 +8294,10 @@ SILVERCASE.NS,Zerodha CASE Silver ETF,Zerodha Mutual Fund,Unknown,Unknown
 GOLDBND.NS,Bandhan Gold ETF,Bandhan Mutual Fund,Unknown,Unknown
 EGOLD.NS,Edelweiss Gold ETF,Edelweiss Mutual Fund,Unknown,Unknown
 ,HDFC Gold ETF,HDFC Mutual Fund,Unknown,Unknown
-HSBCGOLD.NS,HSBC Gold ETF,HSBC Mutual Fund,Unknown,Unknown
 ,ICICI Prudential Gold ETF,ICICI Prudential Mutual Fund,Unknown,Unknown
 ,KOTAK GOLD ETF,Kotak Mahindra Mutual Fund,Unknown,Unknown
 ,LIC MF Gold Exchange Traded Fund,LIC Mutual Fund,Unknown,Unknown
 MOGOLD.NS,Motilal Oswal Gold ETF,Motilal Oswal Mutual Fund,Unknown,Unknown
-,Nippon India ETF Gold BeES,Nippon India Mutual Fund,Unknown,Unknown
 ,Quantum Gold ETF,Quantum Mutual Fund,Unknown,Unknown
 ,SBI Gold ETF,SBI Mutual Fund,Unknown,Unknown
 TATAGOLD.NS,Tata Gold Exchange Traded Fund,Tata Mutual Fund,Unknown,Unknown
@@ -8441,7 +8445,7 @@ UNIONGOLD.NS,Union Gold ETF,Union Mutual Fund,Unknown,Unknown
 0P0001TKDB.BO,Bandhan Nifty Midcap 150 Index Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0001TKDC.BO,Bandhan Nifty Midcap 150 Index Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0001UOP4.BO,Bandhan Nifty Next 50 Index Fund,Bandhan Mutual Fund,Unknown,Unknown
-,Bandhan Nifty Next 50 Index Fund,Bandhan Mutual Fund,Unknown,Unknown
+0P0001UOP5.BO,Bandhan Nifty Next 50 Index Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0001S21J.BO,BANDHAN Nifty Smallcap 250 Index Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0001S21I.BO,BANDHAN Nifty Smallcap 250 Index Fund,Bandhan Mutual Fund,Unknown,Unknown
 0P0001S21F.BO,BANDHAN Nifty Smallcap 250 Index Fund,Bandhan Mutual Fund,Unknown,Unknown
@@ -8519,7 +8523,7 @@ UNIONGOLD.NS,Union Gold ETF,Union Mutual Fund,Unknown,Unknown
 0P0001ON5W.BO,DSP Nifty SDL Plus G-Sec Jun 2028 30:70 Index Fund,DSP Mutual Fund,Unknown,Unknown
 0P0001ON5X.BO,DSP Nifty SDL Plus G-Sec Jun 2028 30:70 Index Fund,DSP Mutual Fund,Unknown,Unknown
 0P0001QE0O.BO,DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund,DSP Mutual Fund,Unknown,Unknown
-,DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund,DSP Mutual Fund,Unknown,Unknown
+0P0001QE0P.BO,DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund,DSP Mutual Fund,Unknown,Unknown
 0P0001QE0R.BO,DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund,DSP Mutual Fund,Unknown,Unknown
 0P0001QE0S.BO,DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund,DSP Mutual Fund,Unknown,Unknown
 0P0001YAZ2.BO,DSP Nifty Smallcap 250 Index Fund,DSP Mutual Fund,Unknown,Unknown
@@ -8606,7 +8610,7 @@ UNIONGOLD.NS,Union Gold ETF,Union Mutual Fund,Unknown,Unknown
 ,Edelweiss Nifty PSU Bond Plus SDL Apr 2026 50:50 Index Fund,Edelweiss Mutual Fund,Unknown,Unknown
 ,Edelweiss Nifty PSU Bond Plus SDL Apr 2026 50:50 Index Fund,Edelweiss Mutual Fund,Unknown,Unknown
 ,Edelweiss Nifty PSU Bond Plus SDL Apr 2026 50:50 Index Fund,Edelweiss Mutual Fund,Unknown,Unknown
-,Edelweiss NIFTY PSU Bond Plus SDL Apr 2027 50:50 Index Fund,Edelweiss Mutual Fund,Unknown,Unknown
+0P0001NFYL.BO,Edelweiss NIFTY PSU Bond Plus SDL Apr 2027 50:50 Index Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P0001NFYK.BO,Edelweiss NIFTY PSU Bond Plus SDL Apr 2027 50:50 Index Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P0001NFYN.BO,Edelweiss NIFTY PSU Bond Plus SDL Apr 2027 50:50 Index Fund,Edelweiss Mutual Fund,Unknown,Unknown
 0P0001NFYO.BO,Edelweiss NIFTY PSU Bond Plus SDL Apr 2027 50:50 Index Fund,Edelweiss Mutual Fund,Unknown,Unknown
@@ -8662,8 +8666,8 @@ UNIONGOLD.NS,Union Gold ETF,Union Mutual Fund,Unknown,Unknown
 0P0001NK4C.BO,HDFC NIFTY Next 50 index Fund,HDFC Mutual Fund,Unknown,Unknown
 0P0001SJJ4.BO,HDFC NIFTY Realty Index Fund,HDFC Mutual Fund,Unknown,Unknown
 0P0001SJJ3.BO,HDFC NIFTY Realty Index Fund,HDFC Mutual Fund,Unknown,Unknown
-0P0001QH88.BO,HDFC Nifty SDL Oct 2026 Index Fund,HDFC Mutual Fund,Unknown,Unknown
-0P0001QH87.BO,HDFC Nifty SDL Oct 2026 Index Fund,HDFC Mutual Fund,Unknown,Unknown
+,HDFC Nifty SDL Oct 2026 Index Fund,HDFC Mutual Fund,Unknown,Unknown
+,HDFC Nifty SDL Oct 2026 Index Fund,HDFC Mutual Fund,Unknown,Unknown
 0P0001QLOK.BO,HDFC NIFTY SDL Plus G-Sec Jun 2027 40:60 Index Fund,HDFC Mutual Fund,Unknown,Unknown
 0P0001QLOJ.BO,HDFC NIFTY SDL Plus G-Sec Jun 2027 40:60 Index Fund,HDFC Mutual Fund,Unknown,Unknown
 0P0001QS37.BO,HDFC NIFTY Smallcap 250 Index Fund,HDFC Mutual Fund,Unknown,Unknown
@@ -8703,7 +8707,7 @@ UNIONGOLD.NS,Union Gold ETF,Union Mutual Fund,Unknown,Unknown
 0P00005UN0.BO,ICICI Prudential Nifty 50 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P0000XUY3.BO,ICICI Prudential Nifty 50 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P00016NVL.BO,ICICI Prudential Nifty 50 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
-,ICICI Prudential Nifty 50 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
+0P00016QKW.BO,ICICI Prudential Nifty 50 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P0001UAN7.BO,ICICI Prudential Nifty 500 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P0001UAN8.BO,ICICI Prudential Nifty 500 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P0001UANA.BO,ICICI Prudential Nifty 500 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
@@ -8733,7 +8737,7 @@ UNIONGOLD.NS,Union Gold ETF,Union Mutual Fund,Unknown,Unknown
 0P0001NYM3.BO,ICICI Prudential Nifty Midcap 150 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P0001NYM4.BO,ICICI Prudential Nifty Midcap 150 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P0000XUYS.BO,ICICI Prudential Nifty Next 50 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
-,ICICI Prudential Nifty Next 50 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
+0P0000XUYR.BO,ICICI Prudential Nifty Next 50 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P0000OPMN.BO,ICICI Prudential Nifty Next 50 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P0000OPMO.BO,ICICI Prudential Nifty Next 50 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P0001Q3DM.BO,ICICI Prudential Nifty Pharma Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
@@ -8788,12 +8792,12 @@ UNIONGOLD.NS,Union Gold ETF,Union Mutual Fund,Unknown,Unknown
 0P0001S9G6.BO,ICICI Prudential Nifty50 Value 20 Index Fund,ICICI Prudential Mutual Fund,Unknown,Unknown
 0P0001RG1H.BO,Kotak BSE Housing Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0001RG1I.BO,Kotak BSE Housing Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
-0P0001RG1E.BO,Kotak BSE Housing Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
+,Kotak BSE Housing Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0001RG1F.BO,Kotak BSE Housing Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0001TAYR.BO,kotak BSE PSU Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0001TAYS.BO,kotak BSE PSU Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0001TAYU.BO,kotak BSE PSU Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
-0P0001TAYV.BO,kotak BSE PSU Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
+,kotak BSE PSU Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0001UL7N.BO,Kotak BSE Sensex Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0001UL7O.BO,Kotak BSE Sensex Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
 0P0001UL7K.BO,Kotak BSE Sensex Index Fund,Kotak Mahindra Mutual Fund,Unknown,Unknown
@@ -8929,11 +8933,11 @@ UNIONGOLD.NS,Union Gold ETF,Union Mutual Fund,Unknown,Unknown
 0P0000XV00.BO,LIC MF Nifty Next 50 Index Fund,LIC Mutual Fund,Unknown,Unknown
 0P0000XUZX.BO,LIC MF Nifty Next 50 Index Fund,LIC Mutual Fund,Unknown,Unknown
 0P0000PUUG.BO,LIC MF Nifty Next 50 Index Fund,LIC Mutual Fund,Unknown,Unknown
-,LIC MF Nifty Next 50 Index Fund,LIC Mutual Fund,Unknown,Unknown
+0P0000PUUH.BO,LIC MF Nifty Next 50 Index Fund,LIC Mutual Fund,Unknown,Unknown
 0P0001VHSW.BO,Motilal Oswal BSE 1000 Index Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P0001VHSX.BO,Motilal Oswal BSE 1000 Index Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P0002PUGA.BO,Motilal Oswal BSE Clean Environment Index Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
-,Motilal Oswal BSE Clean Environment Index Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
+0P0002PNUI.BO,Motilal Oswal BSE Clean Environment Index Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P0001PHVM.BO,Motilal Oswal BSE Enhanced Value Index Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P0001PHVN.BO,Motilal Oswal BSE Enhanced Value Index Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
 0P0001PEG9.BO,Motilal Oswal BSE Financials ex Bank 30 Index Fund,Motilal Oswal Mutual Fund,Unknown,Unknown
@@ -9047,10 +9051,10 @@ UNIONGOLD.NS,Union Gold ETF,Union Mutual Fund,Unknown,Unknown
 0P0001V3A4.BO,Nippon India Nifty 500 Low Volatility 50 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001V3A3.BO,Nippon India Nifty 500 Low Volatility 50 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001V3A0.BO,Nippon India Nifty 500 Low Volatility 50 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
-0P0001V3A1.BO,Nippon India Nifty 500 Low Volatility 50 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
+,Nippon India Nifty 500 Low Volatility 50 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001TO0V.BO,Nippon India Nifty 500 Momentum 50 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001TO0Q.BO,Nippon India Nifty 500 Momentum 50 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
-0P0001TO0S.BO,Nippon India Nifty 500 Momentum 50 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
+,Nippon India Nifty 500 Momentum 50 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001TO0T.BO,Nippon India Nifty 500 Momentum 50 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001V39E.BO,Nippon India Nifty 500 Quality 50 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001V39F.BO,Nippon India Nifty 500 Quality 50 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
@@ -9110,7 +9114,7 @@ UNIONGOLD.NS,Union Gold ETF,Union Mutual Fund,Unknown,Unknown
 0P0001PZ2K.BO,Nippon India Nifty SDL Plus G-Sec - Jun 2028 Maturity 70:30 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001QERV.BO,Nippon India Nifty SDL Plus G-Sec - Jun 2029 Maturity 70:30 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001QERR.BO,Nippon India Nifty SDL Plus G-Sec - Jun 2029 Maturity 70:30 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
-,Nippon India Nifty SDL Plus G-Sec - Jun 2029 Maturity 70:30 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
+0P0001QERS.BO,Nippon India Nifty SDL Plus G-Sec - Jun 2029 Maturity 70:30 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001QERU.BO,Nippon India Nifty SDL Plus G-Sec - Jun 2029 Maturity 70:30 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001KR2R.BO,Nippon India Nifty Smallcap 250 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
 0P0001KR2S.BO,Nippon India Nifty Smallcap 250 Index Fund,Nippon India Mutual Fund,Unknown,Unknown
@@ -9315,7 +9319,7 @@ UNIONGOLD.NS,Union Gold ETF,Union Mutual Fund,Unknown,Unknown
 0P0001TIK6.BO,Tata Nifty200 Alpha 30 Index Fund,Tata Mutual Fund,Unknown,Unknown
 ,Tata Nifty200 Alpha 30 Index Fund,Tata Mutual Fund,Unknown,Unknown
 0P0001TIK5.BO,Tata Nifty200 Alpha 30 Index Fund,Tata Mutual Fund,Unknown,Unknown
-0P0001TIK9.BO,Tata Nifty200 Alpha 30 Index Fund,Tata Mutual Fund,Unknown,Unknown
+,Tata Nifty200 Alpha 30 Index Fund,Tata Mutual Fund,Unknown,Unknown
 ,Tata Nifty200 Alpha 30 Index Fund,Tata Mutual Fund,Unknown,Unknown
 0P0001TIK8.BO,Tata Nifty200 Alpha 30 Index Fund,Tata Mutual Fund,Unknown,Unknown
 0P0001SOGG.BO,Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund,Tata Mutual Fund,Unknown,Unknown
@@ -9333,7 +9337,7 @@ UNIONGOLD.NS,Union Gold ETF,Union Mutual Fund,Unknown,Unknown
 0P0000XVQ7.BO,Taurus Nifty 50 Index Fund,Taurus Mutual Fund,Unknown,Unknown
 0P0000XVQ4.BO,Taurus Nifty 50 Index Fund,Taurus Mutual Fund,Unknown,Unknown
 0P0000OOHH.BO,Taurus Nifty 50 Index Fund,Taurus Mutual Fund,Unknown,Unknown
-,Taurus Nifty 50 Index Fund,Taurus Mutual Fund,Unknown,Unknown
+0P0000OOHI.BO,Taurus Nifty 50 Index Fund,Taurus Mutual Fund,Unknown,Unknown
 0P0000XVTW.BO,UTI Nifty 50 Index Fund,UTI Mutual Fund,Unknown,Unknown
 0P0000XVU2.BO,UTI Nifty 50 Index Fund,UTI Mutual Fund,Unknown,Unknown
 0P00005WL6.BO,UTI Nifty 50 Index Fund,UTI Mutual Fund,Unknown,Unknown
@@ -9387,7 +9391,7 @@ ESILVER.NS,Edelweiss Silver ETF,Edelweiss Mutual Fund,Unknown,Unknown
 HDFCBSE500.NS,HDFC BSE 500 ETF,HDFC Mutual Fund,Unknown,Unknown
 ,HDFC BSE Sensex ETF,HDFC Mutual Fund,Unknown,Unknown
 ,HDFC NIFTY 100 ETF,HDFC Mutual Fund,Unknown,Unknown
-,HDFC NIFTY 1D Rate Liquid ETF,HDFC Mutual Fund,Unknown,Unknown
+HDFCLIQUID.NS,HDFC NIFTY 1D Rate Liquid ETF,HDFC Mutual Fund,Unknown,Unknown
 ,HDFC NIFTY 50 ETF,HDFC Mutual Fund,Unknown,Unknown
 ,HDFC NIFTY BANK ETF,HDFC Mutual Fund,Unknown,Unknown
 HDFCGROWTH.NS,HDFC NIFTY GROWTH SECTORS 15 ETF,HDFC Mutual Fund,Unknown,Growth
@@ -9451,7 +9455,7 @@ CHEMICAL.NS,Kotak Nifty Chemicals ETF,Kotak Mahindra Mutual Fund,Unknown,Unknown
 CONS.NS,Kotak Nifty India Consumption ETF,Kotak Mahindra Mutual Fund,Unknown,Unknown
 IT.NS,Kotak Nifty IT ETF,Kotak Mahindra Mutual Fund,Unknown,Unknown
 MID150.NS,Kotak Nifty Midcap 150 ETF,Kotak Mahindra Mutual Fund,Unknown,Unknown
-MIDCAP.NS,Kotak Nifty Midcap 50 ETF,Kotak Mahindra Mutual Fund,Unknown,Unknown
+,Kotak Nifty Midcap 50 ETF,Kotak Mahindra Mutual Fund,Unknown,Unknown
 MNC.NS,Kotak Nifty MNC ETF,Kotak Mahindra Mutual Fund,Unknown,Unknown
 NEXT50ETF.NS,Kotak Nifty Next 50 ETF,Kotak Mahindra Mutual Fund,Unknown,Unknown
 QUALITY30.NS,Kotak Nifty200 Quality 30 ETF,Kotak Mahindra Mutual Fund,Unknown,Unknown
@@ -9495,7 +9499,6 @@ MOSILVER.NS,Motilal Oswal Silver ETF,Motilal Oswal Mutual Fund,Unknown,Unknown
 ,CPSE ETF,Unknown,Unknown,Unknown
 SNXT30BEES.NS,Nippon India BSE Sensex Next 30 ETF,Nippon India Mutual Fund,Unknown,Unknown
 SENSEXBEES.BO,Nippon India ETF BSE Sensex,Nippon India Mutual Fund,Unknown,Unknown
-SNXT50BEES.BO,Nippon India ETF BSE Sensex Next 50,Nippon India Mutual Fund,Unknown,Unknown
 ,Nippon India ETF Hang Seng BeES,Nippon India Mutual Fund,Unknown,Unknown
 NIF100BEES.NS,Nippon India ETF Nifty 100,Nippon India Mutual Fund,Unknown,Unknown
 ,Nippon India ETF Nifty 1D Rate Liquid BeES,Nippon India Mutual Fund,Unknown,Unknown
@@ -9517,13 +9520,12 @@ LIQGRWBEES.NS,Nippon India Nifty 1D Rate Liquid ETF- Growth,Nippon India Mutual 
 AUTOBEES.NS,Nippon India Nifty Auto ETF,Nippon India Mutual Fund,Unknown,Unknown
 MANUFGBEES.NS,Nippon India Nifty India Manufacturing ETF,Nippon India Mutual Fund,Unknown,Unknown
 PHARMABEES.NS,Nippon India Nifty Pharma ETF,Nippon India Mutual Fund,Unknown,Unknown
-SILVERBEES.NS,Nippon India Silver ETF,Nippon India Mutual Fund,Unknown,Unknown
 QNIFTY.NS,Quantum Nifty 50 ETF,Quantum Mutual Fund,Unknown,Unknown
 SETFBSE100.BO,SBI BSE 100 ETF,SBI Mutual Fund,Unknown,Unknown
 SBIPSUBNK.NS,SBI BSE PSU BANK ETF,SBI Mutual Fund,Unknown,Unknown
 SBISENSEX.BO,SBI BSE SENSEX ETF,SBI Mutual Fund,Unknown,Unknown
 SETFSN50.BO,SBI BSE Sensex Next 50 ETF,SBI Mutual Fund,Unknown,Unknown
-,SBI Nifty 10 yr Benchmark G-Sec ETF,SBI Mutual Fund,Unknown,Unknown
+SBI10YGILT.NS,SBI Nifty 10 yr Benchmark G-Sec ETF,SBI Mutual Fund,Unknown,Unknown
 SBILIQETF.NS,SBI NIFTY 1D Rate Liquid ETF - Growth,SBI Mutual Fund,Unknown,Growth
 ,SBI NIFTY 1D Rate Liquid ETF - IDCW,SBI Mutual Fund,Unknown,IDCW
 SBIQUALITY.NS,SBI Nifty 200 Quality 30 ETF,SBI Mutual Fund,Unknown,Unknown
@@ -9642,12 +9644,12 @@ TATSILV.NS,Tata Silver Exchange Traded Fund,Tata Mutual Fund,Unknown,Unknown
 0P0000XWBK.BO,UTI Children's Equity Fund,UTI Mutual Fund,Unknown,Unknown
 0P00005UYD.BO,UTI Children's Equity Fund,UTI Mutual Fund,Unknown,Unknown
 0P00005UYC.BO,UTI Children's Equity Fund,UTI Mutual Fund,Unknown,Unknown
-0P0000XVSE.BO,UTI Children's Hybrid Fund,UTI Mutual Fund,Unknown,Unknown
-0P00005UYB.BO,UTI Children's Hybrid Fund,UTI Mutual Fund,Unknown,Unknown
+,UTI Children's Hybrid Fund,UTI Mutual Fund,Unknown,Unknown
+,UTI Children's Hybrid Fund,UTI Mutual Fund,Unknown,Unknown
 0P0001FV9W.BO,Aditya Birla Sun Life Retirement Fund-The 30s Plan,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0001FV9Y.BO,Aditya Birla Sun Life Retirement Fund-The 30s Plan,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0001FV9Z.BO,Aditya Birla Sun Life Retirement Fund-The 30s Plan,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
-,Aditya Birla Sun Life Retirement Fund-The 30s Plan,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
+0P0001FVA1.BO,Aditya Birla Sun Life Retirement Fund-The 30s Plan,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0001FVA2.BO,Aditya Birla Sun Life Retirement Fund-The 40s Plan,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0001FVA4.BO,Aditya Birla Sun Life Retirement Fund-The 40s Plan,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 0P0001FVA5.BO,Aditya Birla Sun Life Retirement Fund-The 40s Plan,Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
@@ -11401,10 +11403,10 @@ TATSILV.NS,Tata Silver Exchange Traded Fund,Tata Mutual Fund,Unknown,Unknown
 ,ICICI Prudential Fixed Maturity Plan - Series 88 - 1226 Days Plan F,ICICI Prudential Mutual Fund,Unknown,Unknown
 ,ICICI Prudential Fixed Maturity Plan - Series 88 - 1226 Days Plan F,ICICI Prudential Mutual Fund,Unknown,Unknown
 ,ICICI Prudential Fixed Maturity Plan - Series 88 - 1226 Days Plan F,ICICI Prudential Mutual Fund,Unknown,Unknown
-0P0001QI57.BO,ICICI Prudential Fixed Maturity Plan - Series 88 - 1303 Days Plan S,ICICI Prudential Mutual Fund,Unknown,Unknown
-0P0001QI58.BO,ICICI Prudential Fixed Maturity Plan - Series 88 - 1303 Days Plan S,ICICI Prudential Mutual Fund,Unknown,Unknown
-0P0001QI5A.BO,ICICI Prudential Fixed Maturity Plan - Series 88 - 1303 Days Plan S,ICICI Prudential Mutual Fund,Unknown,Unknown
-0P0001QI5B.BO,ICICI Prudential Fixed Maturity Plan - Series 88 - 1303 Days Plan S,ICICI Prudential Mutual Fund,Unknown,Unknown
+,ICICI Prudential Fixed Maturity Plan - Series 88 - 1303 Days Plan S,ICICI Prudential Mutual Fund,Unknown,Unknown
+,ICICI Prudential Fixed Maturity Plan - Series 88 - 1303 Days Plan S,ICICI Prudential Mutual Fund,Unknown,Unknown
+,ICICI Prudential Fixed Maturity Plan - Series 88 - 1303 Days Plan S,ICICI Prudential Mutual Fund,Unknown,Unknown
+,ICICI Prudential Fixed Maturity Plan - Series 88 - 1303 Days Plan S,ICICI Prudential Mutual Fund,Unknown,Unknown
 ,ICICI Prudential Fixed Maturity Plan - Series 88 - 226 Days Plan E,ICICI Prudential Mutual Fund,Unknown,Unknown
 ,ICICI Prudential Fixed Maturity Plan - Series 88 - 226 Days Plan E,ICICI Prudential Mutual Fund,Unknown,Unknown
 ,ICICI Prudential Fixed Maturity Plan - Series 88 - 226 Days Plan E,ICICI Prudential Mutual Fund,Unknown,Unknown
@@ -13570,14 +13572,14 @@ TATSILV.NS,Tata Silver Exchange Traded Fund,Tata Mutual Fund,Unknown,Unknown
 ,SBI Fixed Maturity Plan (FMP) - Series 50 (1843 Days),SBI Mutual Fund,Unknown,Unknown
 ,SBI Fixed Maturity Plan (FMP) - Series 50 (1843 Days),SBI Mutual Fund,Unknown,Unknown
 ,SBI Fixed Maturity Plan (FMP) - Series 50 (1843 Days),SBI Mutual Fund,Unknown,Unknown
-0P0001N9T2.BO,SBI Fixed Maturity Plan (FMP) - Series 51 (1846 Days),SBI Mutual Fund,Unknown,Unknown
-0P0001N9T3.BO,SBI Fixed Maturity Plan (FMP) - Series 51 (1846 Days),SBI Mutual Fund,Unknown,Unknown
-0P0001N9T5.BO,SBI Fixed Maturity Plan (FMP) - Series 51 (1846 Days),SBI Mutual Fund,Unknown,Unknown
-0P0001N9T6.BO,SBI Fixed Maturity Plan (FMP) - Series 51 (1846 Days),SBI Mutual Fund,Unknown,Unknown
-0P0001NDRK.BO,SBI Fixed Maturity Plan (FMP) - Series 52 (1848 Days),SBI Mutual Fund,Unknown,Unknown
-0P0001NDRL.BO,SBI Fixed Maturity Plan (FMP) - Series 52 (1848 Days),SBI Mutual Fund,Unknown,Unknown
-0P0001NDRN.BO,SBI Fixed Maturity Plan (FMP) - Series 52 (1848 Days),SBI Mutual Fund,Unknown,Unknown
-0P0001NDRO.BO,SBI Fixed Maturity Plan (FMP) - Series 52 (1848 Days),SBI Mutual Fund,Unknown,Unknown
+,SBI Fixed Maturity Plan (FMP) - Series 51 (1846 Days),SBI Mutual Fund,Unknown,Unknown
+,SBI Fixed Maturity Plan (FMP) - Series 51 (1846 Days),SBI Mutual Fund,Unknown,Unknown
+,SBI Fixed Maturity Plan (FMP) - Series 51 (1846 Days),SBI Mutual Fund,Unknown,Unknown
+,SBI Fixed Maturity Plan (FMP) - Series 51 (1846 Days),SBI Mutual Fund,Unknown,Unknown
+,SBI Fixed Maturity Plan (FMP) - Series 52 (1848 Days),SBI Mutual Fund,Unknown,Unknown
+,SBI Fixed Maturity Plan (FMP) - Series 52 (1848 Days),SBI Mutual Fund,Unknown,Unknown
+,SBI Fixed Maturity Plan (FMP) - Series 52 (1848 Days),SBI Mutual Fund,Unknown,Unknown
+,SBI Fixed Maturity Plan (FMP) - Series 52 (1848 Days),SBI Mutual Fund,Unknown,Unknown
 0P0001NJC9.BO,SBI Fixed Maturity Plan (FMP) - Series 53 (1839 Days),SBI Mutual Fund,Unknown,Unknown
 0P0001NJCA.BO,SBI Fixed Maturity Plan (FMP) - Series 53 (1839 Days),SBI Mutual Fund,Unknown,Unknown
 0P0001NJCC.BO,SBI Fixed Maturity Plan (FMP) - Series 53 (1839 Days),SBI Mutual Fund,Unknown,Unknown
@@ -13591,7 +13593,7 @@ TATSILV.NS,Tata Silver Exchange Traded Fund,Tata Mutual Fund,Unknown,Unknown
 0P0001NRLO.BO,SBI Fixed Maturity Plan (FMP) - Series 55 (1849 Days),SBI Mutual Fund,Unknown,Unknown
 0P0001NRLP.BO,SBI Fixed Maturity Plan (FMP) - Series 55 (1849 Days),SBI Mutual Fund,Unknown,Unknown
 0P0001O1UF.BO,SBI Fixed Maturity Plan (FMP) - Series 57 (1835 Days),SBI Mutual Fund,Unknown,Unknown
-,SBI Fixed Maturity Plan (FMP) - Series 57 (1835 Days),SBI Mutual Fund,Unknown,Unknown
+0P0001O1UG.BO,SBI Fixed Maturity Plan (FMP) - Series 57 (1835 Days),SBI Mutual Fund,Unknown,Unknown
 0P0001O1UI.BO,SBI Fixed Maturity Plan (FMP) - Series 57 (1835 Days),SBI Mutual Fund,Unknown,Unknown
 0P0001O1UJ.BO,SBI Fixed Maturity Plan (FMP) - Series 57 (1835 Days),SBI Mutual Fund,Unknown,Unknown
 0P0001O86E.BO,SBI Fixed Maturity Plan (FMP) - Series 58 (1842 Days),SBI Mutual Fund,Unknown,Unknown
@@ -13611,7 +13613,7 @@ TATSILV.NS,Tata Silver Exchange Traded Fund,Tata Mutual Fund,Unknown,Unknown
 ,SBI Fixed Maturity Plan (FMP) - Series 60 (1878 Days),SBI Mutual Fund,Unknown,Unknown
 0P0001OEPC.BO,SBI Fixed Maturity Plan (FMP) - Series 60 (1878 Days),SBI Mutual Fund,Unknown,Unknown
 0P0001ONXE.BO,SBI Fixed Maturity Plan (FMP) - Series 61 (1927 Days),SBI Mutual Fund,Unknown,Unknown
-0P0001ONXF.BO,SBI Fixed Maturity Plan (FMP) - Series 61 (1927 Days),SBI Mutual Fund,Unknown,Unknown
+,SBI Fixed Maturity Plan (FMP) - Series 61 (1927 Days),SBI Mutual Fund,Unknown,Unknown
 0P0001ONXH.BO,SBI Fixed Maturity Plan (FMP) - Series 61 (1927 Days),SBI Mutual Fund,Unknown,Unknown
 0P0001ONXI.BO,SBI Fixed Maturity Plan (FMP) - Series 61 (1927 Days),SBI Mutual Fund,Unknown,Unknown
 ,SBI Fixed Maturity Plan (FMP) - Series 67 (1467 Days),SBI Mutual Fund,Unknown,Unknown
@@ -14468,10 +14470,14 @@ TATSILV.NS,Tata Silver Exchange Traded Fund,Tata Mutual Fund,Unknown,Unknown
 0P0006GL0W.BO,Aditya Birla Sun Life Fixed Maturity Plan-Series VB (136 Days),Aditya Birla Sun Life Mutual Fund,Unknown,Unknown
 ,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days,DSP Mutual Fund,Unknown,Unknown
 ,DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days,DSP Mutual Fund,Unknown,Unknown
+0P0006PR1M.BO,HDFC Charity Fund for Cancer Cure (Feb 2030),HDFC Mutual Fund,Unknown,Unknown
+0P0006PR1N.BO,HDFC Charity Fund for Cancer Cure (Feb 2030),HDFC Mutual Fund,Unknown,Unknown
+0P0006PR1K.BO,HDFC Charity Fund for Cancer Cure (Feb 2030),HDFC Mutual Fund,Unknown,Unknown
+0P0006PR1L.BO,HDFC Charity Fund for Cancer Cure (Feb 2030),HDFC Mutual Fund,Unknown,Unknown
+0P0006NSLH.BO,Kotak Fixed Maturity Plan Series 336,Kotak Mahindra Mutual Fund,Unknown,Unknown
 ,Kotak Fixed Maturity Plan Series 336,Kotak Mahindra Mutual Fund,Unknown,Unknown
-,Kotak Fixed Maturity Plan Series 336,Kotak Mahindra Mutual Fund,Unknown,Unknown
-,Kotak Fixed Maturity Plan Series 336,Kotak Mahindra Mutual Fund,Unknown,Unknown
-,Kotak Fixed Maturity Plan Series 336,Kotak Mahindra Mutual Fund,Unknown,Unknown
+0P0006NSLJ.BO,Kotak Fixed Maturity Plan Series 336,Kotak Mahindra Mutual Fund,Unknown,Unknown
+0P0006NSLK.BO,Kotak Fixed Maturity Plan Series 336,Kotak Mahindra Mutual Fund,Unknown,Unknown
 ,Mirae Asset Fixed Maturity Plan - Series VI- 3 to 6 Months,Mirae Asset Mutual Fund,Unknown,Unknown
 0P00069B1Q.BO,Mirae Asset Fixed Maturity Plan - Series VI- 3 to 6 Months,Mirae Asset Mutual Fund,Unknown,Unknown
 0P00069B1R.BO,Mirae Asset Fixed Maturity Plan - Series VI- 3 to 6 Months,Mirae Asset Mutual Fund,Unknown,Unknown
